@@ -204,9 +204,10 @@ def test_publish_payload_is_strict_json():
     text = json.dumps(payload, allow_nan=False)
 
     round_trip = json.loads(text)
-    # ledger as of 2026-11-22: Bessent 15-22 mb/d (c10) tops the window
-    assert round_trip["current_episode"]["claim_high_mbd"] == 22.0
-    assert round_trip["current_episode"]["independent_consensus_mbd"] == 10.0  # Kpler, 7-day average to 10 Nov 2026 (e62)
+    # ledger as of 2026-11-29: Rubio 13-14 mb/d (c13) and Wright's 14 of
+    # 12 Oct (c11) are the only claims left in the window, so 14 tops it
+    assert round_trip["current_episode"]["claim_high_mbd"] == 14.0
+    assert round_trip["current_episode"]["independent_consensus_mbd"] == 9.25  # Kpler, 7-day average to 24 Nov 2026 (e66)
     assert len(round_trip["claims"]) == len(claims)
     # unverified, never adjudicated language
     assert "unverified" in round_trip["method"]["gap"]
@@ -299,13 +300,14 @@ def test_episode_reflects_wright_revision():
     estimates = load_estimates(CURATED / "hormuz_flow_estimates.csv")
 
     ep = build_current_episode(claims, estimates)
-    # ledger as of 2026-11-22: the anchor moved to Kpler's 10 Nov reading
-    # (e62), so the 45-day window now starts after Wright's 10 of 13 Sep
-    # and Rubio's 13 of 27 Sep is the floor
+    # ledger as of 2026-11-29: the anchor moved to Kpler's 24 Nov reading
+    # (e66), so the 45-day window now starts after Bessent's 15-22 of
+    # 27 Sep (c10) and holds only Wright's 14 of 12 Oct (c11) and Rubio's
+    # 13-14 of 15 Oct (c13); Rubio's 13 is the floor
     assert ep["claim_low_mbd"] == 13.0
-    assert ep["claim_high_mbd"] == 22.0  # Bessent 15-22 mb/d (c10) still tops the window
-    # the newest reading is Kpler's 10.0 for the week to 10 Nov (e62),
-    # above the 7.3 of the week to 28 Oct (e40) but still below every
-    # claim in the window, so the whole gap stays positive
-    assert round(ep["gap_low_mbd"], 1) == 3.0
-    assert round(ep["gap_high_mbd"], 1) == 12.0
+    assert ep["claim_high_mbd"] == 14.0
+    # the newest reading is Kpler's 9.25 for the seven days to 24 Nov
+    # (e66), below the 10.0 of the week to 10 Nov (e62) and below both
+    # claims in the window, so the whole gap stays positive
+    assert round(ep["gap_low_mbd"], 2) == 3.75
+    assert round(ep["gap_high_mbd"], 2) == 4.75
