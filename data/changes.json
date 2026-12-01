@@ -3785,6 +3785,14 @@
    "tie": "congo/uganda/m23",
    "kind": "sources",
    "what": "Uganda to M23 in E. Congo: 1 source added"
+  },
+  {
+   "date": "2026-12-01",
+   "commit": "3546352",
+   "entry": "ethiopia",
+   "tie": "ethiopia/russia/egov",
+   "kind": "sources",
+   "what": "Russia to government in Ethiopia: 3 sources added"
   }
  ]
 }
