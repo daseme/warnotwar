@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-12-01",
  "status": "entered",
  "rule": "A war is on the map if the Uppsala Conflict Data Program (UCDP) counted 1,000 or more killed in battle there in the past twelve months. UCDP uses the same number to call a conflict a war. The rule gets a war on the map. The dot shows all of its dead: in battle, in fighting between armed groups, and civilians killed deliberately.",
  "color_rule": "Five states are colored: those that fight in or back a side in the most wars. The rest are gray and labeled.",
@@ -5323,10 +5323,9 @@
       {
        "class": "document",
        "publisher": "UN Audiovisual Library",
-       "text": "UN footage of the Security Council meeting on the Strait of Hormuz draft, where Russia and China explain their vetoes, 7 April 2026",
+       "text": "UN footage of the Security Council vote on the Strait of Hormuz draft, which was not adopted after Russia and China voted against it; the representatives of both countries speak, 7 April 2026",
        "date": "2026-04",
        "url": "https://media.un.org/unifeed/en/asset/d355/d3552911",
-       "seen": "search listing only, not opened",
        "entered": "2026-11-29"
       }
      ],
@@ -5511,10 +5510,9 @@
       {
        "class": "press",
        "publisher": "Euronews",
-       "text": "Euronews, the Security Council fails to adopt the U.S.-backed resolution extending UN monitoring of Iran sanctions after Russian and Chinese vetoes; China's delegate blames the U.S. withdrawal from the 2015 deal, 18 September 2026",
+       "text": "Euronews, the Security Council fails to adopt the U.S.-drafted resolution extending the UN panel that monitors Iran sanctions for a year, after Russian and Chinese vetoes; the vote was 11 to 2, with Somalia and Pakistan abstaining, 18 September 2026",
        "date": "2026-09",
-       "url": "https://www.euronews.com/2026/09/18/russia-and-china-veto-us-backed-resolution-to-monitor-iran-sanctions",
-       "seen": "search listing only, not opened",
+       "url": "https://www.euronews.com/2026/09/18/russia-and-china-veto-us-backed-resolution-to-monitor-iran-nuclear-sanctions",
        "entered": "2026-11-29"
       }
      ],
@@ -7517,6 +7515,12 @@
    "entry": "nigeria",
    "what": "The United States line to the Nigerian government now carries intelligence among its kinds, and its latest dated source is November 2026.",
    "why": "Nigeria's defence minister said on 16 November 2026 that the armed forces receive real-time U.S. intelligence and satellite support to strike militant leaders. The tier does not change: the line was already on the record."
+  },
+  {
+   "date": "2026-12-01",
+   "entry": "gulf",
+   "what": "Two sources added on 29 November on Russia's and China's lines to Iran were corrected: the Euronews link, and what the Euronews report and the UN footage are said to show.",
+   "why": "Both were entered from search listings without the pages being opened. Opened on 1 December, the Euronews link did not resolve; the report is at a different address and does not carry the remark by China's delegate that the entry gave it. The UN footage of 7 April shows the vote and both countries' representatives speaking in the Security Council; the debate on the vetoes was a separate meeting of the General Assembly on 16 April. Neither line's tier or dates change."
   }
  ],
  "ucdp_note": "UCDP counts deaths in fighting between a state and an opponent, deaths in fighting between armed groups, and civilians killed deliberately. UCDP calls a conflict a war at 1,000 battle deaths in a year, and minor below that. The figures here are our sums of UCDP's rows, updated each month. A flag is UCDP's own mark that a row still needs a check on its deaths, its sides, its place or its source.",
@@ -7638,7 +7642,7 @@
   "sources": 374,
   "sources_unlinked": 33,
   "sources_undated": 53,
-  "sources_unopened": 50,
+  "sources_unopened": 48,
   "checked": 0,
   "one_class": 10
  },

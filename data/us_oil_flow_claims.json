@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-29T13:10:34Z",
+  "generated_at_utc": "2026-12-01T18:13:43Z",
   "first_statement": "2026-03-10",
   "last_statement": "2026-11-28",
   "claim_count": 182,
@@ -6073,7 +6073,7 @@
       "status": "active",
       "supersedes_claim_id": null,
       "disputes_claim_id": null,
-      "notes": "No figure is given, so no value is recorded. He tied the claim to prices, saying oil is coming down to very reasonable numbers. The same comparison an anonymous U.S. official made on 19 November (USOF-20261119-03), and a later reading of the same kind of record claim as USOF-20261120-02; the two speakers point the same way rather than contradicting each other, so no dispute link is recorded, and successive weeks are series members, so no supersedes link is recorded. Kpler put the seven days to 24 November at 9.25 million barrels a day, about 54 percent of its pre-war baseline (estimates row e66). On 23 November PolitiFact examined the same comparison made by Representative Byron Donalds and rated it not supported; a member of Congress is outside this ledger's speaker set, so that statement is not a row here. The statement date is taken from the report's 'Tuesday', which was 24 November. The page could not be opened from this week's run, whose environment allowed no outbound access to news sites; the item was read in a search listing.",
+      "notes": "No figure is given, so no value is recorded. He tied the claim to prices, saying oil is coming down to very reasonable numbers. The same comparison an anonymous U.S. official made on 19 November (USOF-20261119-03), and a later reading of the same kind of record claim as USOF-20261120-02; the two speakers point the same way rather than contradicting each other, so no dispute link is recorded, and successive weeks are series members, so no supersedes link is recorded. Kpler put the seven days to 24 November at 9.25 million barrels a day, about 54 percent of its pre-war baseline (estimates row e66). On 11 November PolitiFact examined the same comparison, made by Representative Byron Donalds on 8 November, and rated it Mostly False; a member of Congress is outside this ledger's speaker set, so that statement is not a row here. The statement date is taken from the report's 'Tuesday', which was 24 November. The page could not be opened from this week's run, whose environment allowed no outbound access to news sites; the item was read in a search listing.",
       "source_publisher": "CBS News",
       "source_date": "2026-11-24",
       "source_title": "Iran war live updates: Trump says U.S. taking more oil through Strait of Hormuz than before war",
