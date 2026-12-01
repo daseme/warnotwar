@@ -3777,6 +3777,14 @@
    "tie": "gulf/china/irn/2",
    "kind": "sources",
    "what": "China to Iran in Iran war: 1 source added"
+  },
+  {
+   "date": "2026-12-01",
+   "commit": "7dcbe2d",
+   "entry": "congo",
+   "tie": "congo/uganda/m23",
+   "kind": "sources",
+   "what": "Uganda to M23 in E. Congo: 1 source added"
   }
  ]
 }
