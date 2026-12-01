@@ -80,6 +80,7 @@ def main():
             if not srcs: fails.append(f'{tid}: no sources'); continue
             dated = []
             pubs, cls = set(), set()
+            dated_read, cls_read = [], set()   # the same, from sources whose page was opened (no 'seen' mark)
             for i, s in enumerate(srcs):
                 counts['sources'] += 1
                 sid = f'{tid}#{i}'
@@ -98,11 +99,24 @@ def main():
                 if s.get('counts', True):
                     if s.get('date'): dated.append(str(s['date']))
                     cls.add(s.get('class'))
+                    if not s.get('seen'):
+                        cls_read.add(s.get('class'))
+                        if s.get('date'): dated_read.append(str(s['date']))
                     if s.get('via') or s.get('publisher'): pubs.add(s.get('via') or s.get('publisher'))   # an unnamed outlet never counts as a second publisher
             # evidence_to
             ev = max(dated) if dated else None
             if write: t['evidence_to'] = ev
             elif t.get('evidence_to') != ev: fails.append(f'{tid}: evidence_to is {t.get("evidence_to")}, sources say {ev}')
+            # a source entered from a search listing ('seen') can describe its page wrongly: on 1 December 2026
+            # twelve of twenty-two such sources needed correcting once opened. So a tier cannot rest on them
+            # alone, and a line whose latest date rests on one is listed until the page is read.
+            if not cls_read: fails.append(f'{tid}: no source whose page was opened')
+            elif t['tier'] == 'open' and ({'backer', 'recipient'} & cls) and not ({'backer', 'recipient'} & cls_read):
+                fails.append(f'{tid}: on the record, but every backer or recipient source is unopened; open one or lower the tier')
+            elif t['tier'] == 'shown' and 'document' in cls and 'document' not in cls_read:
+                fails.append(f'{tid}: documented, but every document source is unopened; open one or lower the tier')
+            if ev != (max(dated_read) if dated_read else None):
+                warns.append(f'{tid}: latest evidence {ev} rests on an unopened source; opened sources reach {max(dated_read) if dated_read else None}')
             # since
             if t.get('since'):
                 # a month with precision year means the line is placed in that month on the stepper but shown as the year

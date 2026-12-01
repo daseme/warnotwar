@@ -764,11 +764,10 @@
       },
       {
        "class": "opponent",
-       "text": "EU sanctions packages",
+       "text": "Council of the EU, the 20th package of sanctions over Russia's war against Ukraine, adopted 23 April 2026",
        "date": "2026-04",
        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/04/23/russia-s-war-of-aggression-against-ukraine-20th-round-of-stern-eu-sanctions-hits-energy-military-industrial-complex-trade-and-financial-services-including-crypto/",
-       "publisher": "European Union",
-       "seen": "search listing only, not opened"
+       "publisher": "Council of the EU"
       },
       {
        "class": "press",
@@ -1318,10 +1317,9 @@
       {
        "class": "research",
        "publisher": "Foundation for Defense of Democracies",
-       "text": "FDD, Sudan turns away from Iranian weapons in hopes of courting Washington: a State Department spokesperson says Islamists within the army coalition still receive technical support from Iran's government including the IRGC, 22 June 2026 (seen in a listing only; it speaks of IRGC technical support to Islamist units, not drones, so it does not date the tie)",
+       "text": "FDD, Sudan turns away from Iranian weapons in hopes of courting Washington: it says Iranian drones gave the army a decisive edge and counts at least seven cargo flights between Iran and Sudan from December 2023 to July 2024, 22 June 2026",
        "date": "2026-06",
-       "url": "https://www.fdd.org/analysis/2026/06/22/sudan-turns-away-from-iranian-weapons-in-hopes-of-courting-washington/",
-       "seen": "search listing only, not opened",
+       "url": "https://www.fdd.org/analysis/sudan-turns-away-from-iranian-weapons-in-hopes-of-courting-washington/",
        "entered": "2026-10-12",
        "counts": false
       }
@@ -2525,8 +2523,7 @@
        "text": "UN Special Rapporteur on Myanmar, The Billion Dollar Death Trade, May 2023",
        "date": "2023-05",
        "url": "https://www.ohchr.org/en/documents/thematic-reports/ahrc53crp2-billion-dollar-death-trade-international-arms-networks-enable",
-       "publisher": "UN Special Rapporteur",
-       "seen": "search listing only, not opened"
+       "publisher": "UN Special Rapporteur"
       },
       {
        "class": "backer",
@@ -2849,7 +2846,7 @@
       },
       {
        "class": "document",
-       "text": "UN Security Council Group of Experts on the DRC, final report S/2025/446, 3 July 2025: Ugandan army deployments in early 2025 made a de facto buffer zone between the territory held by AFC/M23 and the Congolese army",
+       "text": "UN Security Council Group of Experts on the DRC, final report S/2025/446, 3 July 2025: Ugandan army deployments in early 2025 acted as a buffer on M23's northern front, which the experts say gave AFC/M23 a significant tactical advantage",
        "date": "2025-07",
        "url": "https://documents.un.org/doc/undoc/gen/n25/124/40/pdf/n2512440.pdf",
        "publisher": "UN Security Council Group of Experts",
@@ -3008,7 +3005,7 @@
        "entered": "2026-10-12"
       }
      ],
-     "note": "Washington signed a security deal with Kinshasa in December 2025. It trains the army and shares intelligence, and sanctioned Rwandan officers in March 2026.",
+     "note": "Washington and Kinshasa signed a memorandum for a wider security partnership in December 2025. In February 2026 they agreed to share more intelligence and start training programmes. Washington sanctioned Rwandan officers in March 2026.",
      "entered": "2026-10-11",
      "checked": null
     },
@@ -4308,11 +4305,10 @@
       },
       {
        "class": "press",
-       "publisher": "The Statesman",
-       "text": "The Statesman, Trump administration notifies Congress of a $686 million F-16 upgrade for Pakistan; the deal enters a 30-day review; letter dated 8 December, December 2025",
+       "publisher": "IANS",
+       "text": "IANS, Trump administration notifies Congress of a proposed $686 million F-16 upgrade for Pakistan; Congress has 30 days to review it, 10 December 2025",
        "date": "2025-12",
-       "url": "https://www.thestatesman.com/world/trump-administration-notifies-686-million-f16-upgrade-pakistan-1503523755.html",
-       "seen": "search listing only, not opened",
+       "url": "https://ianslive.in/trump-admin-notifies-686m-f-16-upgrade-for-pakistan--20251210071504",
        "entered": "2026-10-12"
       }
      ],
@@ -4530,11 +4526,10 @@
       },
       {
        "class": "press",
-       "publisher": "The Statesman",
-       "text": "The Statesman, Trump administration notifies Congress of a $686 million F-16 upgrade for Pakistan; the deal enters a 30-day review; letter dated 8 December, December 2025",
+       "publisher": "IANS",
+       "text": "IANS, Trump administration notifies Congress of a proposed $686 million F-16 upgrade for Pakistan; Congress has 30 days to review it, 10 December 2025",
        "date": "2025-12",
-       "url": "https://www.thestatesman.com/world/trump-administration-notifies-686-million-f16-upgrade-pakistan-1503523755.html",
-       "seen": "search listing only, not opened",
+       "url": "https://ianslive.in/trump-admin-notifies-686m-f-16-upgrade-for-pakistan--20251210071504",
        "entered": "2026-10-12"
       }
      ],
@@ -4683,11 +4678,10 @@
       },
       {
        "class": "press",
-       "publisher": "WAM",
-       "text": "WAM, Bahrain intercepts 129 missiles and 215 drones since the onset of Iranian attacks, per the Bahrain Defence Force General Command, 16 March 2026",
+       "publisher": "Aletihad",
+       "text": "Aletihad, Bahrain intercepts 129 missiles and 215 drones since the onset of Iranian attacks, citing the Bahrain News Agency, 16 March 2026",
        "date": "2026-03",
-       "url": "https://www.wam.ae/en/article/bz8e77q-bahrain-intercepts-129-missiles-215-drones-since",
-       "seen": "search listing only, not opened",
+       "url": "https://en.aletihad.ae/news/mena-world/4651860/bahrain-intercepts-129-missiles--215-drones-since-onset-of-i",
        "entered": "2026-10-12"
       }
      ],
@@ -4961,9 +4955,9 @@
        "publisher": "U.S. Central Command",
        "text": "CENTCOM, U.S. and Saudi forces strike Iran-backed terrorist sites in Iraq: U.S. Central Command and the Saudi Arabian Armed Forces conducted precision strikes on logistics and weapons sites in eastern Iraq after more than 30 IRGC-directed drone attacks in 72 hours, 28 July 2026",
        "date": "2026-07",
-       "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4558191/us-saudi-forces-strike-iran-backed-terrorist-sites-in-iraq/",
-       "seen": "search listing only, not opened",
-       "entered": "2026-10-12"
+       "url": "https://www.dvidshub.net/news/570951/",
+       "entered": "2026-10-12",
+       "via": "DVIDS"
       },
       {
        "class": "press",
@@ -5025,11 +5019,11 @@
       },
       {
        "class": "press",
-       "text": "Washington Times, 29 July 2026, Jordan intercepts Iranian missiles as Saudi Arabia and the United States launch strikes on Iran-backed militias in Iraq",
+       "text": "Associated Press, 29 July 2026, Jordan intercepts Iranian missiles as the United States and Saudi Arabia launch strikes against militias in Iraq",
        "date": "2026-07",
-       "url": "https://www.washingtontimes.com/news/2026/jul/29/jordan-intercepts-iranian-missiles-saudi-arabia-us-launch-strikes/",
-       "publisher": "Washington Times",
-       "seen": "search listing only, not opened"
+       "url": "https://www.nbcchicago.com/news/national-international/jordan-intercepts-iran-missiles-us-saudi-arabia-launch-strikes-iraq/3967706/",
+       "publisher": "Associated Press",
+       "via": "NBC Chicago"
       },
       {
        "class": "press",
@@ -5124,12 +5118,12 @@
       },
       {
        "class": "press",
-       "publisher": "ITV News",
-       "text": "ITV News, the UK will allow the US to use its bases to attack missile sites in Iran, the Prime Minister says, 1 March 2026",
+       "publisher": "Evening Standard",
+       "text": "Evening Standard, the UK has agreed to a U.S. request to use British bases to attack Iranian missile sites, the Prime Minister says, 1 March 2026",
        "date": "2026-03",
-       "url": "https://www.itv.com/news/2026-03-01/uk-will-allow-us-to-use-bases-to-attack-missile-sites-in-iran-pm-says",
-       "seen": "search listing only, not opened",
-       "entered": "2026-10-12"
+       "url": "https://www.yahoo.com/news/articles/uk-allow-us-bases-attack-214701110.html",
+       "entered": "2026-10-12",
+       "via": "Yahoo News"
       }
      ],
      "note": "Britain let the U.S. use RAF Fairford and Diego Garcia from 1 March 2026 to hit Iranian missile depots and launchers. British jets shot down Iranian drones over Jordan, Iraq and Qatar.",
@@ -5264,11 +5258,10 @@
       },
       {
        "class": "document",
-       "publisher": "UN Meetings Coverage",
-       "text": "UN Meetings Coverage, General Assembly debates the Strait of Hormuz closure after China and Russia veto the Gulf states' draft; both explain their vetoes, April 2026",
+       "publisher": "UN General Assembly",
+       "text": "UN General Assembly, record of the 79th plenary meeting, 16 April 2026, on the use of the veto: Russia and China explain their vetoes of the draft on the Strait of Hormuz",
        "date": "2026-04",
-       "url": "https://press.un.org/en/2026/ga12758.doc.htm",
-       "seen": "search listing only, not opened",
+       "url": "https://transcripts.un.org/en/ga/80/79.txt",
        "entered": "2026-10-12"
       }
      ],
@@ -5341,11 +5334,10 @@
      "sources": [
       {
        "class": "opponent",
-       "text": "U.S. State Department designations of three Chinese satellite firms, 8 May 2026",
+       "text": "U.S. State Department, Disrupting Iran's Overseas Military Procurement Networks: designations of 11 entities and three individuals in Iran, China, Belarus and the UAE, among them several China-based entities providing satellite imagery, 8 May 2026",
        "date": "2026-05",
        "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/disrupting-irans-overseas-military-procurement-networks",
-       "publisher": "U.S. State Department",
-       "seen": "search listing only, not opened"
+       "publisher": "U.S. State Department"
       },
       {
        "class": "opponent",
@@ -5356,7 +5348,7 @@
       },
       {
        "class": "press",
-       "text": "Wall Street Journal, September 2026, on 1,300 shipments of drone and missile parts",
+       "text": "Wall Street Journal, September 2026, on about 1,300 shipments to Iran of parts that can be used for drones and missiles; read only as relayed by the Jerusalem Post, 24 September 2026",
        "date": "2026-09",
        "url": "https://www.wsj.com/politics/china-iran-aid-xi-trump-summit-e6541ae8",
        "publisher": "Wall Street Journal",
@@ -5427,13 +5419,13 @@
        "entered": "2026-10-12"
       },
       {
-       "class": "document",
-       "publisher": "UN Meetings Coverage",
-       "text": "UN Meetings Coverage, General Assembly speakers diverge over the veto blocking renewal of the Iran sanctions panel, with China and Russia explaining their votes, 2026",
-       "date": "2026-09",
-       "url": "https://press.un.org/en/2026/ga12792.doc.htm",
-       "seen": "search listing only, not opened",
-       "entered": "2026-10-12"
+       "class": "press",
+       "publisher": "UN News",
+       "text": "UN News, Member States weigh the Security Council veto on the Iran sanctions panel in the General Assembly; China's delegate speaks, 1 October 2026",
+       "date": "2026-10",
+       "url": "https://news.un.org/en/story/2026/10/1168505",
+       "entered": "2026-10-12",
+       "counts": false
       }
      ],
      "note": "The U.S. seized an Iranian ship carrying dual-use cargo from China and sanctioned Chinese firms for selling Iran satellite targeting data. The seizure and the sanctions are by a party, so they count as a claim; the Journal's reporting carries the tier.",
@@ -5990,7 +5982,7 @@
       "arms"
      ],
      "tier": "open",
-     "stance": "its state arms exporter says the first batch delivered was two aircraft, not twelve",
+     "stance": "AeroTime and The Aviationist report that its state arms exporter told Reuters the first batch was two aircraft",
      "since": null,
      "since_precision": null,
      "ended": null,
@@ -5998,21 +5990,29 @@
      "sources": [
       {
        "class": "recipient",
-       "text": "Addis Standard, Prime Minister Abiy Ahmed's office says Ethiopia has received twelve Russian Su-35 fighter jets and plans to acquire four S-400 air defence batteries, announced at the Russia-Africa summit in Moscow, 28 October 2026",
+       "text": "Addis Standard, Prime Minister Abiy Ahmed says in a statement that Ethiopia has taken delivery of twelve Russian Su-35 fighter jets and would also acquire four S-400 air defence batteries; he was in Moscow for the Russia-Africa summit, 28 October 2026",
        "date": "2026-10",
-       "url": "https://addisstandard.com/news-alert-ethiopia-receives-12-russian-su-35-fighter-jets-plans-to-acquire-four-s-400-air-defense-batteries/",
+       "url": "https://allafrica.com/stories/202610290101.html",
        "publisher": "Addis Standard",
-       "seen": "search listing only, not opened",
-       "entered": "2026-11-01"
+       "entered": "2026-11-01",
+       "via": "AllAfrica"
       },
       {
-       "class": "backer",
-       "text": "Rosoboronexport, Russia's state arms exporter, tells Reuters the first batch delivered to the Ethiopian air force on 28 October 2026 was two aircraft, not twelve",
+       "class": "press",
+       "text": "Reuters, Ethiopia says it has taken delivery of 12 Russian Su-35 fighter jets; Rostec did not immediately respond to a request for comment, 28 October 2026",
        "date": "2026-10",
-       "url": "https://www.usnews.com/news/world/articles/2026-10-28/ethiopia-says-it-has-taken-delivery-of-12-russian-su-35-fighter-jets",
-       "publisher": "Rosoboronexport",
-       "seen": "search listing only, not opened",
-       "entered": "2026-11-01"
+       "url": "https://kfgo.com/?p=1368849",
+       "publisher": "Reuters",
+       "entered": "2026-11-01",
+       "via": "KFGO"
+      },
+      {
+       "class": "press",
+       "text": "AeroTime, Rosoboronexport told Reuters that a first batch of two Su-35s had been delivered, 29 October 2026; The Aviationist says the same on 30 October. The copies of the Reuters report that were read do not carry that line",
+       "date": "2026-10",
+       "url": "https://www.aerotime.aero/articles/ethiopia-receives-first-russian-su-35-fighters-plans-s-400-air-defense-purchase",
+       "publisher": "AeroTime",
+       "entered": "2026-12-01"
       },
       {
        "class": "press",
@@ -6031,7 +6031,7 @@
        "entered": "2026-11-01"
       }
      ],
-     "note": "Abiy Ahmed announced the delivery at the Russia-Africa summit in Moscow on 28 October 2026: twelve Su-35 fighters received and four S-400 batteries to follow, a year early. Russia's arms exporter said the first batch was two aircraft. No price and no delivery date for the air defence batteries. Russian weapons to Ethiopia are older than the window: defenceWeb reported Yak-130 trainers and Orion-E drones in January 2026, and Ethiopia flies Su-30Ks built for India in the 1990s. SIPRI's arms transfers database could not be reached from this week's run and has not been checked for this tie.",
+     "note": "Abiy Ahmed announced the delivery on 28 October 2026 while in Moscow for the Russia-Africa summit: twelve Su-35 fighters received and four S-400 batteries to follow, a year early. AeroTime and The Aviationist reported that Russia's arms exporter told Reuters the first batch was two aircraft; the copies of the Reuters report that were read do not carry that line. No price and no delivery date for the air defence batteries. Russian weapons to Ethiopia are older than the window: defenceWeb reported Yak-130 trainers and Orion-E drones in January 2026, and Ethiopia flies Su-30Ks built for India in the 1990s. SIPRI's arms transfers database could not be reached from this week's run and has not been checked for this tie.",
      "entered": "2026-11-01",
      "checked": null
     }
@@ -6197,7 +6197,7 @@
      "since": null,
      "since_precision": null,
      "ended": null,
-     "evidence_to": "2025-09",
+     "evidence_to": "2023-05",
      "sources": [
       {
        "class": "recipient",
@@ -6233,11 +6233,11 @@
       {
        "class": "press",
        "publisher": "HumAngle",
-       "text": "HumAngle, Nigeria buys Sky Whale Max hybrid drones from Shenzhen Yangda Security of China with training, alongside its CH-4, Wing Loong II and CH-3B fleet, September 2025",
-       "date": "2025-09",
-       "url": "https://humanglemedia.com/armed-drones-making-a-strong-entrance-in-nigerias-anti-terror-campaign",
-       "seen": "search listing only, not opened",
-       "entered": "2026-10-12"
+       "text": "HumAngle, as reposted by Pacesetter Frontier: Chinese-built drones bought for the Nigerian Air Force, two Wing Loong II, two CH-3 and four CH-4, were due before the end of 2021, September 2021",
+       "date": "2021-09",
+       "url": "https://news.pacesetterfrontier.com/?p=4988",
+       "entered": "2026-10-12",
+       "via": "Pacesetter Frontier"
       }
      ],
      "note": "Nigeria's air chief announced the first Chinese Wing Loong II drones in 2020. More came in 2023.",
@@ -6616,19 +6616,21 @@
      "evidence_to": "2026-01",
      "sources": [
       {
-       "class": "backer",
-       "text": "Russian statements at the UN Security Council, January 2026",
+       "class": "document",
+       "text": "UN Meetings Coverage, press release SC/16271, January 2026",
        "date": "2026-01",
        "url": "https://press.un.org/en/2026/sc16271.doc.htm",
-       "publisher": "Russian mission to the UN",
-       "seen": "search listing only, not opened"
+       "publisher": "UN Meetings Coverage",
+       "seen": "search listing only, not opened",
+       "counts": false
       },
       {
-       "class": "press",
+       "class": "backer",
        "text": "UN News, 5 January 2026, Security Council divided after Maduro's seizure; Russia and China call the US action armed aggression",
        "date": "2026-01",
        "url": "https://news.un.org/en/story/2026/01/1166706",
-       "publisher": "UN News"
+       "publisher": "Russian mission to the UN",
+       "via": "UN News"
       },
       {
        "class": "press",
@@ -6764,7 +6766,6 @@
        "text": "ITV News, UK forces were involved in the U.S. seizure of a Russian-flagged tanker, the MoD says, naming RFA Tideforce and RAF surveillance; Healey tells MPs it was part of efforts against sanctions busting, 7 January 2026",
        "date": "2026-01",
        "url": "https://www.itv.com/news/2026-01-07/us-says-it-has-seized-russia-linked-oil-tanker-in-atlantic",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-12"
       }
      ],
@@ -7526,6 +7527,30 @@
    "entry": "gulf",
    "what": "Twenty-two sources across the map that had been entered from search listings were opened and read on 1 December. Ten say what the entry says. Twelve were reworded or corrected, among them three on Iran's war: The National does not name Somalia as an abstainer, the open part of the NBC report does not name the port of Amirabad, and Reuters said the Saudi air force likely struck Iran.",
    "why": "A description written from a search listing can say more than the page does. Twenty-six more sources are still marked as not opened, because their pages refused the reader."
+  },
+  {
+   "date": "2026-12-01",
+   "entry": "ethiopia",
+   "what": "On Russia's line to the Ethiopian government, the statement that the first batch was two aircraft is now attributed to the outlets that carry it, and the speaker of the announcement is Abiy Ahmed, not his office.",
+   "why": "The entry said Russia's arms exporter told Reuters the first batch was two aircraft, not twelve. The Reuters report was read on 1 December on three sites that carry it, and it does not have that line; it says Rostec did not immediately respond. AeroTime and The Aviationist say the exporter told Reuters so. The tier does not change: it rests on Abiy's own announcement."
+  },
+  {
+   "date": "2026-12-01",
+   "entry": "nigeria",
+   "what": "The HumAngle report on China's line to the Nigerian government is from September 2021, not September 2025, and does not report the purchase the entry gave it. The line's latest evidence moves from September 2025 to May 2023.",
+   "why": "A repost that credits HumAngle was read on 1 December. It lists Wing Loong II, CH-3 and CH-4 drones due before the end of 2021 and does not mention Sky Whale Max drones or Shenzhen Yangda Security."
+  },
+  {
+   "date": "2026-12-01",
+   "entry": "sudan",
+   "what": "The FDD report on Iran's line to the Sudanese army was described wrongly and is corrected.",
+   "why": "The entry said a State Department spokesperson spoke of Iranian technical support to Islamist units, and that the report was not about drones. Read on 1 December, the report has no such statement and has a section on Iranian drones."
+  },
+  {
+   "date": "2026-12-01",
+   "entry": "gulf",
+   "what": "A second pass on 1 December read fifteen more sources that had been entered from search listings, most of them on a copy of the same report at another address. Seven were corrected, among them: the State Department release of 8 May 2026 speaks of several China-based entities, not three satellite firms; the General Assembly debate on the Iran sanctions veto was on 1 October 2026, not in September; and the note on the United States' line to the Congolese government now says training and intelligence sharing were agreed in February 2026.",
+   "why": "Where a page would not open, a copy of the same report was read and the link now points to the copy that was read. Ten sources are still marked as not opened."
   }
  ],
  "ucdp_note": "UCDP counts deaths in fighting between a state and an opponent, deaths in fighting between armed groups, and civilians killed deliberately. UCDP calls a conflict a war at 1,000 battle deaths in a year, and minor below that. The figures here are our sums of UCDP's rows, updated each month. A flag is UCDP's own mark that a row still needs a check on its deaths, its sides, its place or its source.",
@@ -7644,10 +7669,10 @@
   "undated": 0,
   "weapons": 53,
   "weapons_sipri": 7,
-  "sources": 375,
+  "sources": 376,
   "sources_unlinked": 33,
   "sources_undated": 53,
-  "sources_unopened": 26,
+  "sources_unopened": 10,
   "checked": 0,
   "one_class": 10
  },
