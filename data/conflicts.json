@@ -702,11 +702,10 @@
      "sources": [
       {
        "class": "recipient",
-       "text": "Russian General Staff statement, 26 April 2025",
+       "text": "Kremlin, the chief of the General Staff, Valery Gerasimov, reports to the president, 26 April 2025",
        "date": "2025-04",
        "url": "http://www.kremlin.ru/events/president/news/76800",
-       "publisher": "Russian General Staff",
-       "seen": "search listing only, not opened"
+       "publisher": "Kremlin"
       },
       {
        "class": "backer",
@@ -2151,11 +2150,10 @@
       {
        "class": "opponent",
        "publisher": "Wall Street Journal",
-       "text": "Wall Street Journal, Iran has stepped up military help to the Houthis with intelligence for targeting, training and tactical advice, citing people briefed on intelligence from Saudi Arabia and Yemen's anti-Houthi alliance, 17 October 2026",
+       "text": "Wall Street Journal, as relayed by Iran International: Iran has helped the Houthis target drone and missile attacks and provided training, intelligence and tactical guidance, citing people briefed on intelligence from Saudi Arabia and Yemen's anti-Houthi alliance, 17 October 2026",
        "date": "2026-10",
        "url": "https://www.iranintl.com/en/202610170171",
        "via": "Iran International",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-18"
       },
       {
@@ -2165,16 +2163,14 @@
        "date": "2026-10",
        "url": "https://www.pbs.org/newshour/world/saudi-diplomat-says-iran-is-encouraging-houthi-escalation-of-attacks-on-the-kingdom",
        "via": "PBS NewsHour",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-18"
       },
       {
        "class": "research",
-       "text": "Security Council Report, Yemen forecast for October 2026: ahead of the Panel of Experts' final report, due to the Council on 15 October 2026, the Panel's briefings find more weapons being built inside Yemen and the arms embargo too weak to stop the flow of sanctioned materiel",
+       "text": "Security Council Report, Yemen forecast for October 2026: ahead of the Panel of Experts' final report, due to the Council on 15 October, the Panel seems to have reported that more arms are being produced inside Yemen and that the arms embargo has become insufficient to stop the flow of sanctioned materiel",
        "date": "2026-10",
        "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-10/yemen-91.php",
        "publisher": "Security Council Report",
-       "seen": "search listing only, not opened",
        "entered": "2026-11-01"
       }
      ],
@@ -2318,7 +2314,6 @@
        "date": "2026-11",
        "url": "https://www.aljazeera.com/news/2026/11/11/yemeni-forces-houthis-exchange-attacks-claim-to-inflict-heavy-losses",
        "publisher": "Al Jazeera",
-       "seen": "search listing only, not opened",
        "entered": "2026-11-15"
       }
      ],
@@ -2847,11 +2842,18 @@
      "sources": [
       {
        "class": "document",
-       "text": "UN Security Council Group of Experts on the DRC, July 2024 and July 2025 reports",
-       "date": "2025-07",
+       "text": "UN Security Council Group of Experts on the DRC, final report S/2024/432, 4 June 2024 (the link opens the French text): M23 troops, vehicles and supplies passed regularly through Ugandan territory, and some Ugandan army and military intelligence officials gave M23 active support",
+       "date": "2024-06",
        "url": "https://documents.un.org/doc/undoc/gen/n24/118/81/pdf/n2411881.pdf",
+       "publisher": "UN Security Council Group of Experts"
+      },
+      {
+       "class": "document",
+       "text": "UN Security Council Group of Experts on the DRC, final report S/2025/446, 3 July 2025: Ugandan army deployments in early 2025 made a de facto buffer zone between the territory held by AFC/M23 and the Congolese army",
+       "date": "2025-07",
+       "url": "https://documents.un.org/doc/undoc/gen/n25/124/40/pdf/n2512440.pdf",
        "publisher": "UN Security Council Group of Experts",
-       "seen": "search listing only, not opened"
+       "entered": "2026-12-01"
       },
       {
        "class": "press",
@@ -2880,11 +2882,10 @@
      "sources": [
       {
        "class": "document",
-       "text": "UN Group of Experts on the DRC, final report S/2026/466, 11 June 2026",
+       "text": "UN Group of Experts on the DRC, final report S/2025/446, 3 July 2025: the joint Congolese-Ugandan Operation Shujaa against the ADF, and more Ugandan troops sent in 2025",
        "date": "2025-07",
        "url": "https://documents.un.org/doc/undoc/gen/n25/124/40/pdf/n2512440.pdf",
-       "publisher": "UN Group of Experts",
-       "seen": "search listing only, not opened"
+       "publisher": "UN Group of Experts"
       },
       {
        "class": "press",
@@ -2910,12 +2911,12 @@
       },
       {
        "class": "recipient",
-       "publisher": "AllAfrica",
-       "text": "AllAfrica, President Tshisekedi donates ten Toyota Land Cruisers to the UPDF serving under Operation Shujaa, handed over in Beni, August 2026",
+       "publisher": "Nile Post",
+       "text": "Nile Post, President Tshisekedi donates ten Toyota Land Cruisers to the UPDF serving under Operation Shujaa, handed over in Beni, 3 August 2026",
        "date": "2026-08",
        "url": "https://allafrica.com/stories/202608030417.html",
-       "seen": "search listing only, not opened",
-       "entered": "2026-10-12"
+       "entered": "2026-10-12",
+       "via": "AllAfrica"
       }
      ],
      "note": "Ugandan troops have fought the ADF beside the Congolese army since 2021 and doubled their numbers in 2025. Uganda is on both sides of this map. The UN experts' report carries this; Uganda's own words are not yet entered as a source.",
@@ -2986,11 +2987,10 @@
      "sources": [
       {
        "class": "backer",
-       "text": "U.S.-DRC security memorandum of December 2025 under the Washington Accords",
+       "text": "U.S. State Department, Strategic Partnership Agreement between the United States and the Democratic Republic of the Congo, released 4 December 2025: it has a part on security and defence cooperation and says the two governments shall explore a security memorandum",
        "date": "2025-12",
        "url": "https://www.state.gov/strategic-partnership-agreement-between-the-government-of-the-united-states-of-america-and-the-government-of-the-democratic-republic-of-the-congo",
-       "publisher": "U.S. State Department",
-       "seen": "search listing only, not opened"
+       "publisher": "U.S. State Department"
       },
       {
        "class": "research",
@@ -3506,7 +3506,6 @@
        "text": "Military Africa, Burkina Faso receives more Chinese armoured vehicles (Norinco CS/VP14 and VN22), January 2025",
        "date": "2025-01",
        "url": "https://military.africa/2025/01/burkina-faso-receives-more-chinese-armoured-vehicles",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-12"
       }
      ],
@@ -3541,8 +3540,7 @@
        "text": "Iranian government statement on the defence ministers' meeting, 23 February 2026",
        "date": "2026-02",
        "url": "https://x.com/Iran_GOV/status/2025846263539699877",
-       "publisher": "Iranian government",
-       "seen": "search listing only, not opened"
+       "publisher": "Iranian government"
       },
       {
        "class": "press",
@@ -4333,7 +4331,7 @@
      "since": null,
      "since_precision": null,
      "ended": null,
-     "evidence_to": "2026-09",
+     "evidence_to": "2026-08",
      "sources": [
       {
        "class": "document",
@@ -4360,10 +4358,9 @@
       {
        "class": "press",
        "publisher": "The Express Tribune",
-       "text": "The Express Tribune, UN report flags the TTP's cross-border terrorist threat, September 2026",
-       "date": "2026-09",
+       "text": "The Express Tribune, UN report flags the TTP's cross-border terrorist threat, 16 August 2026",
+       "date": "2026-08",
        "url": "https://tribune.com.pk/story/2624114/un-report-flags-ttps-cross-border-terrorist-threat",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-12"
       }
      ],
@@ -4733,7 +4730,6 @@
        "text": "Sharjah24, Qatar announces the interception of 63 Iranian missiles and 11 drones and affirms its right to respond, 1 March 2026",
        "date": "2026-03",
        "url": "https://sharjah24.ae/en/Articles/2026/03/01/Qatar-announces-interception-of-63-Iranian-missiles-11-drones",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-12"
       }
      ],
@@ -4988,10 +4984,9 @@
       {
        "class": "press",
        "publisher": "Babel (Ukraine) relaying Reuters",
-       "text": "Babel, Reuters reports Saudi Arabia secretly attacked Iran in late March 2026 in response to strikes on its territory, citing officials; Riyadh did not confirm, 2026",
+       "text": "Babel, Reuters reports the Saudi air force likely struck Iran in late March 2026 in response to strikes on its territory, citing two Western and two Iranian officials; Riyadh did not confirm, 13 May 2026",
        "date": "2026",
        "url": "https://babel.ua/en/news/126930-reuters-saudi-arabia-secretly-attacked-iran-in-response-to-strikes-on-its-territory",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-12"
       }
      ],
@@ -5042,7 +5037,6 @@
        "date": "2026-05",
        "url": "https://www.france24.com/en/middle-east/20260514-why-did-saudi-arabia-and-the-uae-allegedly-carry-out-secret-bombing-raids-iran",
        "publisher": "France 24",
-       "seen": "search listing only, not opened",
        "entered": "2026-11-01"
       }
      ],
@@ -5238,10 +5232,9 @@
       {
        "class": "press",
        "publisher": "NBC News",
-       "text": "NBC News, Russia is shipping TNT, ammunition and drone parts to Iran across the Caspian Sea to Amirabad port, citing a European government document confirmed by a Western official, 17 August 2026",
+       "text": "NBC News, Russia is shipping TNT, ammunition and drone parts to Iran across the Caspian Sea, citing a European government document verified by a Western official, 17 August 2026",
        "date": "2026-08",
        "url": "https://www.nbcnews.com/politics/national-security/russia-shipping-explosives-iran-bolster-missile-drone-arsenal-us-war-rcna592892",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-12"
       },
       {
@@ -5317,7 +5310,6 @@
        "text": "Al Jazeera, Russia and China veto the U.S. draft renewing the UN panel that monitors Iran sanctions; 11 in favour, 2 against, 2 abstentions, 17 September 2026",
        "date": "2026-09",
        "url": "https://www.aljazeera.com/news/2026/9/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-18"
       },
       {
@@ -5500,11 +5492,10 @@
       },
       {
        "class": "press",
-       "text": "The National, 17 September 2026, Russia and China veto the U.S. draft extending UN monitoring of Iran sanctions; 11 in favour, Pakistan and Somalia abstaining",
+       "text": "The National, 17 September 2026, Russia and China veto the U.S. draft extending UN monitoring of Iran sanctions; 11 in favour, two against and two abstentions, Pakistan among them",
        "date": "2026-09",
        "url": "https://www.thenationalnews.com/news/us/2026/09/17/russia-and-china-veto-us-draft-to-extend-un-monitoring-of-iran-sanctions/",
        "publisher": "The National",
-       "seen": "search listing only, not opened",
        "entered": "2026-11-01"
       },
       {
@@ -5985,7 +5976,6 @@
        "date": "2025-12",
        "url": "https://capitalethiopia.com/2025/12/28/egypt-has-agreed-to-develop-assab-and-doraleh-considered-as-pressure-on-ethiopia",
        "via": "The National",
-       "seen": "search listing only, not opened",
        "entered": "2026-10-12"
       }
      ],
@@ -6026,11 +6016,10 @@
       },
       {
        "class": "press",
-       "text": "The Moscow Times, Ethiopia receives twelve Russian Su-35 fighter jets, 28 October 2026; Rostec did not answer a request for comment",
+       "text": "The Moscow Times, Ethiopia receives twelve Russian Su-35 fighter jets, 28 October 2026; Rostec did not immediately answer a request for comment",
        "date": "2026-10",
        "url": "https://www.themoscowtimes.com/2026/10/28/ethiopia-receives-12-russian-su-35-fighter-jets-a94110",
        "publisher": "The Moscow Times",
-       "seen": "search listing only, not opened",
        "entered": "2026-11-01"
       },
       {
@@ -6039,7 +6028,6 @@
        "date": "2026-10",
        "url": "https://aljazeera.com/news/2026/10/29/why-is-russia-sending-fighter-jets-and-air-defences-to-ethiopia",
        "publisher": "Al Jazeera",
-       "seen": "search listing only, not opened",
        "entered": "2026-11-01"
       }
      ],
@@ -6190,7 +6178,6 @@
        "text": "Reuters, 16 November 2026, Nigeria's defence minister Christopher Musa: the armed forces receive real-time U.S. intelligence and satellite support to find and strike militant leaders, and more helicopters are due from the United States and Italy",
        "date": "2026-11",
        "url": "https://sg.news.yahoo.com/nigeria-says-us-intelligence-support-175458489.html",
-       "seen": "search listing only, not opened",
        "entered": "2026-11-22"
       }
      ],
@@ -7521,6 +7508,24 @@
    "entry": "gulf",
    "what": "Two sources added on 29 November on Russia's and China's lines to Iran were corrected: the Euronews link, and what the Euronews report and the UN footage are said to show.",
    "why": "Both were entered from search listings without the pages being opened. Opened on 1 December, the Euronews link did not resolve; the report is at a different address and does not carry the remark by China's delegate that the entry gave it. The UN footage of 7 April shows the vote and both countries' representatives speaking in the Security Council; the debate on the vetoes was a separate meeting of the General Assembly on 16 April. Neither line's tier or dates change."
+  },
+  {
+   "date": "2026-12-01",
+   "entry": "congo",
+   "what": "Three sources on the lines from Uganda and the United States were corrected to say what the linked documents are.",
+   "why": "They had been entered from search listings without the pages being opened. Opened on 1 December: the report linked on Uganda's line to M23 is the UN experts' report of June 2024 alone, so the July 2025 report now has its own source and link. The report linked on Uganda's line to the Congolese government is that July 2025 report, S/2025/446, not a report of June 2026. The State Department page is a Strategic Partnership Agreement that says the two governments shall explore a security memorandum; it is not a security memorandum. No tier or date on these lines changes."
+  },
+  {
+   "date": "2026-12-01",
+   "entry": "pakistan",
+   "what": "The Express Tribune report on the line from Afghanistan to the Pakistani Taliban is dated 16 August 2026, not September, and the line's latest evidence moves from September to August 2026.",
+   "why": "The page was opened on 1 December and carries that date."
+  },
+  {
+   "date": "2026-12-01",
+   "entry": "gulf",
+   "what": "Twenty-two sources across the map that had been entered from search listings were opened and read on 1 December. Ten say what the entry says. Twelve were reworded or corrected, among them three on Iran's war: The National does not name Somalia as an abstainer, the open part of the NBC report does not name the port of Amirabad, and Reuters said the Saudi air force likely struck Iran.",
+   "why": "A description written from a search listing can say more than the page does. Twenty-six more sources are still marked as not opened, because their pages refused the reader."
   }
  ],
  "ucdp_note": "UCDP counts deaths in fighting between a state and an opponent, deaths in fighting between armed groups, and civilians killed deliberately. UCDP calls a conflict a war at 1,000 battle deaths in a year, and minor below that. The figures here are our sums of UCDP's rows, updated each month. A flag is UCDP's own mark that a row still needs a check on its deaths, its sides, its place or its source.",
@@ -7639,10 +7644,10 @@
   "undated": 0,
   "weapons": 53,
   "weapons_sipri": 7,
-  "sources": 374,
+  "sources": 375,
   "sources_unlinked": 33,
   "sources_undated": 53,
-  "sources_unopened": 48,
+  "sources_unopened": 26,
   "checked": 0,
   "one_class": 10
  },
