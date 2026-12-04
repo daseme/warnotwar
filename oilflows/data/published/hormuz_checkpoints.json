@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-11-27T01:55:21Z",
+  "generated_at_utc": "2026-12-04T09:47:37Z",
   "note": "Real dated checkpoints from the record, for the teaching module's real-tape mode. Selection is rule-derived from events statable without knowing the future: pre-shock anchor, first and last Hormuz threshold crossings, month-firsts snapped to observed market days, latest observation. Every value is the latest figure PUBLISHED by the checkpoint date, per field, with its own as-of date. Peak markers are hindsight and ship as reveal-time annotations only.",
   "revision_note": "Archive values: activity indices are revised after first publication, so the reading a checkpoint shows is today's archive of that date, not a screenshot of what a reader saw then.",
   "sources": {
@@ -92,7 +92,7 @@
       "hormuz_asof": "2026-02-27",
       "yanbu": 92.4,
       "yanbu_asof": "2026-02-27",
-      "fujairah": 85.0,
+      "fujairah": 84.9,
       "fujairah_asof": "2026-02-27",
       "buffer": 54.4,
       "buffer_week_end": "2026-02-20"
@@ -144,7 +144,7 @@
       "bno_asof": "2026-05-01",
       "hormuz": 3.7,
       "hormuz_asof": "2026-04-28",
-      "yanbu": 309.8,
+      "yanbu": 309.7,
       "yanbu_asof": "2026-04-28",
       "fujairah": 84.8,
       "fujairah_asof": "2026-04-28",
@@ -162,7 +162,7 @@
       "bno_asof": "2026-06-01",
       "hormuz": 1.9,
       "hormuz_asof": "2026-05-29",
-      "yanbu": 508.3,
+      "yanbu": 508.2,
       "yanbu_asof": "2026-05-29",
       "fujairah": 17.0,
       "fujairah_asof": "2026-05-29",
@@ -245,7 +245,7 @@
       "id": "2026-11-02",
       "date": "2026-11-02",
       "why": "first market day of November",
-      "days_to_next": 22,
+      "days_to_next": 29,
       "brent": 107.39,
       "brent_asof": "2026-11-02",
       "bno": 65.95,
@@ -260,22 +260,22 @@
       "buffer_week_end": "2026-10-23"
     },
     {
-      "id": "2026-11-24",
-      "date": "2026-11-24",
+      "id": "2026-12-01",
+      "date": "2026-12-01",
       "why": "latest observation",
       "days_to_next": null,
-      "brent": 91.8,
-      "brent_asof": "2026-11-24",
-      "bno": 57.75,
-      "bno_asof": "2026-11-24",
-      "hormuz": 0.6,
-      "hormuz_asof": "2026-11-21",
+      "brent": 98.28,
+      "brent_asof": "2026-12-01",
+      "bno": 61.96,
+      "bno_asof": "2026-12-01",
+      "hormuz": 0.9,
+      "hormuz_asof": "2026-11-28",
       "yanbu": 8.3,
-      "yanbu_asof": "2026-11-20",
-      "fujairah": 92.8,
-      "fujairah_asof": "2026-11-20",
-      "buffer": 41.0,
-      "buffer_week_end": "2026-11-13"
+      "yanbu_asof": "2026-11-24",
+      "fujairah": 99.0,
+      "fujairah_asof": "2026-11-27",
+      "buffer": 39.9,
+      "buffer_week_end": "2026-11-20"
     }
   ]
 }
