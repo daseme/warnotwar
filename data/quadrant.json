@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-04T10:49:21Z",
+ "generated_at_utc": "2026-12-05T03:07:03Z",
  "war_start": "2026-02-28",
  "rules": {
   "think": "BNO's last close of the week, read the way the front page reads it. Under $49 it says peace. Over $55 it says war. Between them is the perpetual war sweet spot.",
@@ -24,7 +24,7 @@
   "deaths_conflict_month": 25
  },
  "sources": {
-  "bno": "daily closes from Yahoo Finance, last 2026-12-03",
+  "bno": "daily closes from Yahoo Finance, last 2026-12-04",
   "portwatch": "IMF PortWatch, seven-day tanker count at the strait, last 2026-11-29",
   "ledger": "the tracker figures we keep beside the U.S. statements, newest 2026-11-24",
   "ucdp": "Uppsala, GED 26.1, Candidate 26.01 to 26.09, reaching 2026-09, pulled 2026-11-12"
@@ -128,13 +128,13 @@
   "week": "2026-11-30",
   "to": "2026-12-06",
   "partial": true,
-  "bno": 60.72,
-  "bno_date": "2026-12-03",
+  "bno": 60.03,
+  "bno_date": "2026-12-04",
   "think": "war",
   "days": {
    "peace": 0,
    "sweet": 0,
-   "war": 4
+   "war": 5
   },
   "signals": {
    "index": 0.9,
@@ -1529,13 +1529,13 @@
    "week": "2026-11-30",
    "to": "2026-12-06",
    "partial": true,
-   "bno": 60.72,
-   "bno_date": "2026-12-03",
+   "bno": 60.03,
+   "bno_date": "2026-12-04",
    "think": "war",
    "days": {
     "peace": 0,
     "sweet": 0,
-    "war": 4
+    "war": 5
    },
    "signals": {
     "index": 0.9,
