@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-09T15:28:36Z",
+ "generated_at_utc": "2026-12-10T09:58:07Z",
  "schema_version": 1,
  "window_start": "2025-06-23",
  "war_start": "2026-02-28",
@@ -15,16 +15,16 @@
  },
  "latest": {
   "brent_spot": {
-   "date": "2026-12-01",
-   "value": 98.28
+   "date": "2026-12-08",
+   "value": 101.36
   },
   "brent_yoy_pct": {
-   "date": "2026-12-01",
-   "value": 53.0
+   "date": "2026-12-08",
+   "value": 60.1
   },
   "bno": {
-   "date": "2026-12-08",
-   "value": 59.42
+   "date": "2026-12-09",
+   "value": 58.87
   },
   "ovx": {
    "date": "2026-12-08",
@@ -39,21 +39,21 @@
    "value": 1.77
   },
   "corr20": {
-   "date": "2026-12-08",
-   "value": -0.13
+   "date": "2026-12-09",
+   "value": -0.136
   },
   "spy_drawdown_pct": {
-   "date": "2026-12-08",
-   "value": -7.02
+   "date": "2026-12-09",
+   "value": -6.97
   },
   "us10y": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "value": 5.01
   }
  },
- "bno_brent_ratio_60obs_median": 0.5514,
- "brent_equiv_of_bno_high": 99.7,
- "brent_equiv_of_bno_low": 88.9,
+ "bno_brent_ratio_60obs_median": 0.5758,
+ "brent_equiv_of_bno_high": 95.5,
+ "brent_equiv_of_bno_low": 85.1,
  "jump_days": [
   "2026-01-08",
   "2026-02-18",
