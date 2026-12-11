@@ -101,6 +101,7 @@ TIME_BASIS_PLAIN = {
     "cumulative_since_summer": "running total since summer 2026",
     "cumulative_since_jun_2026": "running total since June 2026",
     "past_six_months": "the previous six months",
+    "cumulative_since_nov_1": "running total since 1 November 2026",
 }
 
 ARCHIVE_STATUS_PLAIN = {
