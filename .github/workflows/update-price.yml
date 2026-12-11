@@ -15,7 +15,7 @@ jobs:
     outputs:
       pushed: ${{ steps.commit.outputs.pushed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Fetch and update price
         env:
@@ -32,8 +32,13 @@ jobs:
             echo "no price change"
           else
             git commit -m "update BNO close price"
-            git push
-            echo "pushed=true" >> "$GITHUB_OUTPUT"
+            # another bot may have pushed while this ran: replay on top and try again
+            for attempt in 1 2 3; do
+              if git pull --rebase && git push; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 10))
+            done
+            echo "could not push after three tries"; exit 1
           fi
 
   deploy:

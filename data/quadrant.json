@@ -1,10 +1,10 @@
 {
- "schema_version": 1,
- "generated_at_utc": "2026-12-05T11:09:31Z",
+ "schema_version": 2,
+ "generated_at_utc": "2026-12-11T02:58:19Z",
  "war_start": "2026-02-28",
  "rules": {
   "think": "BNO's last close of the week, read the way the front page reads it. Under $49 it says peace. Over $55 it says war. Between them is the perpetual war sweet spot.",
-  "are": "Is the oil leaving? Under three quarters of normal, we call the strait shut. Normal is about 17 million barrels a day, the pre-war rate Kpler's own percentages imply. We take a tracker's weekly figure when it is less than three weeks old, and its average for the month when it is older. Figures for a single day are left out, and so are figures that count refined products with the crude. If no tracker has a figure for a week, we read PortWatch's ship signals near the strait against a normal late-2025 week, and the week says so.",
+  "are": "Is the oil leaving? Under three quarters of normal, we call the strait shut. Normal is about 17 million barrels a day, the pre-war rate Kpler's own percentages imply. A week is read from the newest tracker figure, and a seven-day average comes before a longer one from the same days. If another tracker's figure from within a week of it falls on the other side of the line, the week is disputed and goes in no box. A figure counts for three weeks. After that we use a tracker's average for the month if one was published. If none was, the week has no reading and no box. Figures for a single day are left out. So are figures that count refined products with the crude, and figures dated only to the middle of a month. For weeks before any tracker published a figure, we read PortWatch's ship signals near the strait against a normal late-2025 week, and the week says so.",
   "deaths": "Uppsala's best estimate of deaths in the Iran war, by the month the event began. 84 or more in a month is the war line, which is 1,000 a year. 25 or more is the conflict line. This year's months are provisional until Uppsala's yearly release. Months Uppsala has not reached are blank.",
   "cells": {
    "are-think": "we are at war and we think we are",
@@ -12,7 +12,8 @@
    "are-sweet": "we are at war and we think it is perpetual war",
    "think-not-are": "we are not at war but we think we are",
    "open-sweet": "we are not at war and we think it is perpetual war",
-   "neither": "we are not at war and we think we are not"
+   "neither": "we are not at war and we think we are not",
+   "disputed": "the trackers disagree on the strait"
   }
  },
  "thresholds": {
@@ -20,14 +21,16 @@
   "bno_high": 55.0,
   "strait_open_share": 0.75,
   "prewar_mbd": 17.0,
+  "stale_days": 21,
+  "cluster_days": 7,
   "deaths_war_month": 84,
   "deaths_conflict_month": 25
  },
  "sources": {
-  "bno": "daily closes from Yahoo Finance, last 2026-12-04",
+  "bno": "daily closes from Yahoo Finance, last 2026-12-09",
   "portwatch": "IMF PortWatch, seven-day tanker count at the strait, last 2026-11-29",
   "ledger": "the tracker figures we keep beside the U.S. statements, newest 2026-11-24",
-  "ucdp": "Uppsala, GED 26.1, Candidate 26.01 to 26.09, reaching 2026-09, pulled 2026-11-12"
+  "ucdp": "Uppsala, GED 26.1, Candidate 26.01 to 26.09, Candidate 26.0.10, reaching 2026-10, pulled 2026-12-10"
  },
  "deaths_months": [
   {
@@ -77,27 +80,37 @@
    "best": 22,
    "state": "quiet",
    "provisional": true
+  },
+  {
+   "month": "2026-10",
+   "best": 0,
+   "state": "quiet",
+   "provisional": true
   }
  ],
  "counts": {
   "are-not-think": 10,
   "are-sweet": 14,
-  "are-think": 9,
-  "think-not-are": 6
+  "are-think": 10,
+  "think-not-are": 4,
+  "disputed": 2
  },
  "counts_sweet_as_think": {
-  "are-think": 23,
+  "are-think": 24,
   "are-not-think": 10,
-  "think-not-are": 6,
+  "think-not-are": 4,
   "neither": 0
  },
  "deaths_moves": {
-  "from_pull": "2026-11-11",
-  "to_pull": "2026-11-12",
+  "from_pull": "2026-11-12",
+  "to_pull": "2026-12-10",
   "moved": [],
-  "months_added": []
+  "months_added": [
+   "2026-10"
+  ]
  },
- "weeks_full": 39,
+ "weeks_full": 40,
+ "weeks_unplaced": [],
  "lags": [
   {
    "from": "2026-03-02",
@@ -125,16 +138,16 @@
   }
  ],
  "current": {
-  "week": "2026-11-30",
-  "to": "2026-12-06",
+  "week": "2026-12-07",
+  "to": "2026-12-13",
   "partial": true,
-  "bno": 60.03,
-  "bno_date": "2026-12-04",
+  "bno": 58.87,
+  "bno_date": "2026-12-09",
   "think": "war",
   "days": {
    "peace": 0,
    "sweet": 0,
-   "war": 5
+   "war": 3
   },
   "signals": {
    "index": 0.9,
@@ -152,7 +165,7 @@
   },
   "are": "shut",
   "deaths": {
-   "month": "2026-11",
+   "month": "2026-12",
    "best": null,
    "state": "unknown",
    "provisional": true
@@ -1274,8 +1287,8 @@
    "are": "shut",
    "deaths": {
     "month": "2026-10",
-    "best": null,
-    "state": "unknown",
+    "best": 0,
+    "state": "quiet",
     "provisional": true
    },
    "cell": "are-think"
@@ -1309,8 +1322,8 @@
    "are": "open",
    "deaths": {
     "month": "2026-10",
-    "best": null,
-    "state": "unknown",
+    "best": 0,
+    "state": "quiet",
     "provisional": true
    },
    "cell": "think-not-are"
@@ -1344,8 +1357,8 @@
    "are": "open",
    "deaths": {
     "month": "2026-10",
-    "best": null,
-    "state": "unknown",
+    "best": 0,
+    "state": "quiet",
     "provisional": true
    },
    "cell": "think-not-are"
@@ -1379,8 +1392,8 @@
    "are": "open",
    "deaths": {
     "month": "2026-10",
-    "best": null,
-    "state": "unknown",
+    "best": 0,
+    "state": "quiet",
     "provisional": true
    },
    "cell": "think-not-are"
@@ -1440,20 +1453,31 @@
    "strait": {
     "source": "ledger",
     "basis": "weekly",
-    "tracker": "Rystad Energy",
-    "mbd": 13.0,
-    "date": "2026-11-14",
-    "share": 0.765,
-    "estimate_id": "e67"
+    "tracker": "Kpler",
+    "mbd": 10.0,
+    "date": "2026-11-10",
+    "share": 0.588,
+    "estimate_id": "e62"
    },
-   "are": "open",
+   "strait_against": [
+    {
+     "source": "ledger",
+     "basis": "weekly",
+     "tracker": "Rystad Energy",
+     "mbd": 13.0,
+     "date": "2026-11-14",
+     "share": 0.765,
+     "estimate_id": "e67"
+    }
+   ],
+   "are": "disputed",
    "deaths": {
     "month": "2026-11",
     "best": null,
     "state": "unknown",
     "provisional": true
    },
-   "cell": "think-not-are"
+   "cell": "disputed"
   },
   {
    "week": "2026-11-16",
@@ -1475,20 +1499,31 @@
    "strait": {
     "source": "ledger",
     "basis": "weekly",
-    "tracker": "Rystad Energy",
-    "mbd": 13.0,
-    "date": "2026-11-14",
-    "share": 0.765,
-    "estimate_id": "e67"
+    "tracker": "Kpler",
+    "mbd": 10.0,
+    "date": "2026-11-10",
+    "share": 0.588,
+    "estimate_id": "e62"
    },
-   "are": "open",
+   "strait_against": [
+    {
+     "source": "ledger",
+     "basis": "weekly",
+     "tracker": "Rystad Energy",
+     "mbd": 13.0,
+     "date": "2026-11-14",
+     "share": 0.765,
+     "estimate_id": "e67"
+    }
+   ],
+   "are": "disputed",
    "deaths": {
     "month": "2026-11",
     "best": null,
     "state": "unknown",
     "provisional": true
    },
-   "cell": "think-not-are"
+   "cell": "disputed"
   },
   {
    "week": "2026-11-23",
@@ -1528,7 +1563,7 @@
   {
    "week": "2026-11-30",
    "to": "2026-12-06",
-   "partial": true,
+   "partial": false,
    "bno": 60.03,
    "bno_date": "2026-12-04",
    "think": "war",
@@ -1554,6 +1589,41 @@
    "are": "shut",
    "deaths": {
     "month": "2026-11",
+    "best": null,
+    "state": "unknown",
+    "provisional": true
+   },
+   "cell": "are-think"
+  },
+  {
+   "week": "2026-12-07",
+   "to": "2026-12-13",
+   "partial": true,
+   "bno": 58.87,
+   "bno_date": "2026-12-09",
+   "think": "war",
+   "days": {
+    "peace": 0,
+    "sweet": 0,
+    "war": 3
+   },
+   "signals": {
+    "index": 0.9,
+    "date": "2026-11-29",
+    "share": 0.009
+   },
+   "strait": {
+    "source": "ledger",
+    "basis": "weekly",
+    "tracker": "Kpler",
+    "mbd": 9.25,
+    "date": "2026-11-24",
+    "share": 0.544,
+    "estimate_id": "e66"
+   },
+   "are": "shut",
+   "deaths": {
+    "month": "2026-12",
     "best": null,
     "state": "unknown",
     "provisional": true

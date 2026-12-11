@@ -22,6 +22,8 @@ from zoneinfo import ZoneInfo
 
 import xlrd
 
+import history_file
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DAILY = os.path.join(ROOT, "data", "market_daily.json")
 OUT_META = os.path.join(ROOT, "data", "market_meta.json")
@@ -70,6 +72,33 @@ def yahoo_closes(sym):
     if not out:
         raise RuntimeError(f"yahoo {sym}: no closes")
     return out
+
+
+def reconcile_history(bno):
+    """Repair history.json against Yahoo's BNO closes: a day the price bot
+    missed is added, and a price it wrote before the close is corrected.
+    Only finished sessions are in `bno`, so today's entry is never touched."""
+    history = history_file.load()
+    if not history:
+        return
+    by_day = {e["d"]: e for e in history}
+    first, changed = history[0]["d"], []
+    for day, close in sorted(bno.items()):
+        if day < first:
+            continue
+        p = round(close, 2)
+        e = by_day.get(day)
+        if e is None:
+            by_day[day] = {"d": day, "p": p}
+            changed.append(f"{day} added {p}")
+        elif abs(e["p"] - p) > 0.011:
+            changed.append(f"{day} {e['p']} -> {p}")
+            e["p"] = p
+            if "h" in e and e["h"] < p:
+                e["h"] = p
+    if changed:
+        history_file.save([by_day[k] for k in sorted(by_day)])
+        print("history.json repaired: " + "; ".join(changed))
 
 
 def eia_brent_spot():
@@ -165,6 +194,7 @@ def main():
         lambda: fred_series("DGS10", fred_start),
         lambda: (yahoo_closes("^TNX"), "Yahoo ^TNX"))
     bno = yahoo_closes("BNO")
+    reconcile_history(bno)
     spy = yahoo_closes("SPY")
 
     brent_dates = sorted(brent)

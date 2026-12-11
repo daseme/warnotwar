@@ -694,3 +694,14 @@ The line rests on the Africa Corps announcement of January 2024 (100 soldiers, 2
 `balochistan/china/pak` · `balochistan/usa/pak` · `balochistan/india/baloch` · holds: **not checked** · in the queue for: copied lines, entered 14 November 2026
 
 When Balochistan became its own war, the lines to Pakistan from China (SIPRI) and the U.S. (the F-16 package) were copied onto it on the same sources; neither source names Balochistan. India's line rests on Pakistan's statements at the UN, which name the Baloch separatists and the Pakistani Taliban together. Check that each belongs on this war, and find a source on arms used in Balochistan.
+
+## The Ethiopia split, 10 December 2026
+
+Ethiopia became two wars when UCDP's October file put its conflict over the government at 1,056 battle deaths in the twelve months. These calls were made in the split and have not been read by a person:
+
+- `amhara/turkey/egov` and `amhara/uae/egov` are copies of the lines on Ethiopia, with the same sources. None of those sources was reopened to see whether it names Amhara or Fano.
+- The names. "Ethiopia" is the alliance's war since September 2026 and keeps the rest of the country's dead (the Oromo Liberation Army, civilians, fighting between groups). "Amhara" is the army against Fano since 2023. UCDP's count for the alliance war is more in Amhara state than in Tigray, so the dot is not called Tigray.
+- UCDP's name for the alliance force is EPFAS, with first events on 20 September 2026. That it is the Alliance for Survival rests on the date and the places, not on a UCDP page.
+- UCDP counts 22 Fano battle deaths in September and none in October, and codes the fighting in Amhara state under the alliance from 20 September. Amhara stays on the map while its twelve months hold 1,000; on this course it leaves in 2027.
+- Amhara's status line is from UCDP's counts only. No news report was read for it.
+- The Ethiopia dot moved north to Tigray so the two dots do not sit on each other.

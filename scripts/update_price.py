@@ -1,5 +1,14 @@
+"""Record BNO's close for the day in history.json. Run by update-price.yml.
+
+Needs FINNHUB_KEY. The entry is dated by the last trade, in New York time.
+A run that lands while the market is open writes the price so far; the next
+run after the close overwrites it, and scripts/build_market.py repairs any
+day that was missed against Yahoo's daily closes.
+"""
 import json, os, sys, datetime, urllib.request
 from zoneinfo import ZoneInfo
+
+import history_file
 
 API_KEY = os.environ["FINNHUB_KEY"]
 url = f"https://finnhub.io/api/v1/quote?symbol=BNO&token={API_KEY}"
@@ -23,8 +32,7 @@ if traded_at:
 else:
     day = datetime.datetime.now(NY).strftime("%Y-%m-%d")
 
-with open("history.json") as f:
-    history = json.load(f)
+history = history_file.load()
 
 last = history[-1]["d"] if history else ""
 if last == day:
@@ -43,5 +51,4 @@ else:
     print(f"Quote is for {day}, older than last entry {last}; nothing to do")
     sys.exit(0)
 
-with open("history.json", "w") as f:
-    json.dump(history, f, separators=(",", ":"))
+history_file.save(history)

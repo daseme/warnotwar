@@ -15,8 +15,8 @@ jobs:
     outputs:
       pushed: ${{ steps.commit.outputs.pushed }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - run: pip install xlrd
@@ -25,18 +25,25 @@ jobs:
           FRED_KEY: ${{ secrets.FRED_KEY }}
       # the quadrant's market axis and the line under the heuristic read this
       - run: python3 scripts/build_quadrant.py
+      # nothing is committed unless the heuristic's numbers agree with their sources
+      - run: python3 scripts/check_quadrant.py
       - name: commit if changed
         id: commit
         run: |
           git config user.name "market-bot"
           git config user.email "actions@github.com"
-          git add data/market_daily.json data/market_meta.json data/quadrant.json
+          git add data/market_daily.json data/market_meta.json data/quadrant.json history.json   # history.json when the build repaired a day
           if git diff --cached --quiet; then
             echo "no data changes"
           else
             git commit -m "update market data"
-            git push
-            echo "pushed=true" >> "$GITHUB_OUTPUT"
+            # another bot may have pushed while this ran: replay on top and try again
+            for attempt in 1 2 3; do
+              if git pull --rebase && git push; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 10))
+            done
+            echo "could not push after three tries"; exit 1
           fi
 
   deploy:

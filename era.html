@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>warnotwar.com</title>
+<title>An era of endless wars · warnotwar.com</title>
+<meta name="description" content="We have entered an era of endless wars. Is the Iran war one of these?">
 <style>
   /* Same field as the front page: the page is black, and the state colour
      is a full-height band only as wide as the text it sits behind. */
@@ -84,23 +85,37 @@
     document.body.classList.toggle("full", mid);
   }
 
+  // the live quote, or null: a slow or blocked request gives up after five seconds
+  async function liveQuote() {
+    try {
+      const opts = AbortSignal.timeout ? { signal: AbortSignal.timeout(5000) } : {};
+      const data = await fetch(`https://finnhub.io/api/v1/quote?symbol=${TICKER}&token=${API_KEY}`, opts).then(r => r.json());
+      return data && data.c > 0 ? data.c : null;
+    } catch (e) { return null; }
+  }
+  // the last stored daily close from this site's own history, or null
+  async function lastClose() {
+    try {
+      const hist = await fetch("/history.json").then(r => r.json());
+      const last = hist[hist.length - 1];
+      return last && last.p > 0 ? last.p : null;
+    } catch (e) { return null; }
+  }
+
+  let coloured = false;
   async function fetchPrice() {
     // ?price=71.39 previews a colour without waiting for the market
     const preview = Number(new URLSearchParams(location.search).get("price"));
     if (preview > 0) { render(preview); return; }
-    try {
-      const res = await fetch(`https://finnhub.io/api/v1/quote?symbol=${TICKER}&token=${API_KEY}`);
-      const data = await res.json();
-      if (!data.c) throw new Error("no price");
-      render(data.c);
-    } catch (e) {
-      // live quote unavailable: fall back to the last stored daily close
-      try {
-        const hist = await fetch("/history.json").then(r => r.json());
-        const last = hist[hist.length - 1];
-        if (last && last.p) render(last.p);
-      } catch (e2) { /* stay on the neutral background */ }
+    const live = liveQuote();
+    // first load: colour from the last close at once, then from the live quote when it comes
+    if (!coloured) {
+      const close = await lastClose();
+      if (close && !coloured) { render(close); coloured = true; }
     }
+    const price = await live;
+    if (price) { render(price); coloured = true; }
+    // neither loaded: stay on the neutral background
   }
 
   fetchPrice();

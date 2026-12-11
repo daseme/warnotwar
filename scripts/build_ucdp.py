@@ -59,6 +59,7 @@ BY_COUNTRY = {
 BY_CONFLICT = {
     'gulf': [14609, 16905],  # Iran - Israel; Iran - Israel, United States of America
     'balochistan': [325, 14859],  # Pakistan: Balochistan; BRAS - Civilians
+    'amhara': [16069, 15364],  # Ethiopia: Government/Amhara (Fano); Fano - Civilians
 }
 # a country entry also takes these UCDP conflicts wherever their events fall. Pakistan's war crosses into
 # Afghanistan; Afghanistan's own conflicts (its government against its opponents) are another war and stay out.
@@ -257,6 +258,14 @@ def main():
     last_year = this_year - 1
     cand = df[df['_cand'] == True]
     reach = df.month.max()
+    # the map's rule is a rolling twelve months, ending at the last month UCDP has reached. The window is
+    # written in data/conflicts.json because the pages read it there; a pull that reaches a new month stops
+    # here until the window is rolled, so a thirteenth month never enters a sum.
+    ry, rm = int(reach[:4]), int(reach[5:7])
+    want_from = f'{ry}-01' if rm == 12 else f'{ry - 1}-{rm + 1:02d}'
+    if (win_from, win_to) != (want_from, reach):
+        sys.exit(f"build stopped, nothing written. UCDP reaches {reach}, so the map's twelve months are {want_from} to {reach}; "
+                 f"data/conflicts.json says {win_from} to {win_to}. Roll its window, then rerun.")
     flagged = round(float((cand.code_status != 'Clear').mean()), 3) if len(cand) else None
 
     out = {
