@@ -29,4 +29,5 @@ PYTHON="$PY" bash "$ROOT/scripts/publish_oilflows.sh"
 # the quadrant reads the files just published
 cd "$ROOT"
 python3 scripts/build_quadrant.py >/dev/null
+python3 scripts/check_quadrant.py --quiet
 echo "weekly refresh complete"

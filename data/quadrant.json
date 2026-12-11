@@ -1,10 +1,10 @@
 {
- "schema_version": 1,
- "generated_at_utc": "2026-12-10T17:15:58Z",
+ "schema_version": 2,
+ "generated_at_utc": "2026-12-11T02:26:26Z",
  "war_start": "2026-02-28",
  "rules": {
   "think": "BNO's last close of the week, read the way the front page reads it. Under $49 it says peace. Over $55 it says war. Between them is the perpetual war sweet spot.",
-  "are": "Is the oil leaving? Under three quarters of normal, we call the strait shut. Normal is about 17 million barrels a day, the pre-war rate Kpler's own percentages imply. We take a tracker's weekly figure when it is less than three weeks old, and its average for the month when it is older. Figures for a single day are left out, and so are figures that count refined products with the crude. If no tracker has a figure for a week, we read PortWatch's ship signals near the strait against a normal late-2025 week, and the week says so.",
+  "are": "Is the oil leaving? Under three quarters of normal, we call the strait shut. Normal is about 17 million barrels a day, the pre-war rate Kpler's own percentages imply. A week is read from the newest tracker figure, and a seven-day average comes before a longer one from the same days. If another tracker's figure from within a week of it falls on the other side of the line, the week is disputed and goes in no box. A figure counts for three weeks. After that we use a tracker's average for the month if one was published. If none was, the week has no reading and no box. Figures for a single day are left out. So are figures that count refined products with the crude, and figures dated only to the middle of a month. For weeks before any tracker published a figure, we read PortWatch's ship signals near the strait against a normal late-2025 week, and the week says so.",
   "deaths": "Uppsala's best estimate of deaths in the Iran war, by the month the event began. 84 or more in a month is the war line, which is 1,000 a year. 25 or more is the conflict line. This year's months are provisional until Uppsala's yearly release. Months Uppsala has not reached are blank.",
   "cells": {
    "are-think": "we are at war and we think we are",
@@ -12,7 +12,8 @@
    "are-sweet": "we are at war and we think it is perpetual war",
    "think-not-are": "we are not at war but we think we are",
    "open-sweet": "we are not at war and we think it is perpetual war",
-   "neither": "we are not at war and we think we are not"
+   "neither": "we are not at war and we think we are not",
+   "disputed": "the trackers disagree on the strait"
   }
  },
  "thresholds": {
@@ -20,6 +21,8 @@
   "bno_high": 55.0,
   "strait_open_share": 0.75,
   "prewar_mbd": 17.0,
+  "stale_days": 21,
+  "cluster_days": 7,
   "deaths_war_month": 84,
   "deaths_conflict_month": 25
  },
@@ -83,12 +86,13 @@
   "are-not-think": 10,
   "are-sweet": 14,
   "are-think": 10,
-  "think-not-are": 6
+  "think-not-are": 4,
+  "disputed": 2
  },
  "counts_sweet_as_think": {
   "are-think": 24,
   "are-not-think": 10,
-  "think-not-are": 6,
+  "think-not-are": 4,
   "neither": 0
  },
  "deaths_moves": {
@@ -98,6 +102,7 @@
   "months_added": []
  },
  "weeks_full": 40,
+ "weeks_unplaced": [],
  "lags": [
   {
    "from": "2026-03-02",
@@ -1440,20 +1445,31 @@
    "strait": {
     "source": "ledger",
     "basis": "weekly",
-    "tracker": "Rystad Energy",
-    "mbd": 13.0,
-    "date": "2026-11-14",
-    "share": 0.765,
-    "estimate_id": "e67"
+    "tracker": "Kpler",
+    "mbd": 10.0,
+    "date": "2026-11-10",
+    "share": 0.588,
+    "estimate_id": "e62"
    },
-   "are": "open",
+   "strait_against": [
+    {
+     "source": "ledger",
+     "basis": "weekly",
+     "tracker": "Rystad Energy",
+     "mbd": 13.0,
+     "date": "2026-11-14",
+     "share": 0.765,
+     "estimate_id": "e67"
+    }
+   ],
+   "are": "disputed",
    "deaths": {
     "month": "2026-11",
     "best": null,
     "state": "unknown",
     "provisional": true
    },
-   "cell": "think-not-are"
+   "cell": "disputed"
   },
   {
    "week": "2026-11-16",
@@ -1475,20 +1491,31 @@
    "strait": {
     "source": "ledger",
     "basis": "weekly",
-    "tracker": "Rystad Energy",
-    "mbd": 13.0,
-    "date": "2026-11-14",
-    "share": 0.765,
-    "estimate_id": "e67"
+    "tracker": "Kpler",
+    "mbd": 10.0,
+    "date": "2026-11-10",
+    "share": 0.588,
+    "estimate_id": "e62"
    },
-   "are": "open",
+   "strait_against": [
+    {
+     "source": "ledger",
+     "basis": "weekly",
+     "tracker": "Rystad Energy",
+     "mbd": 13.0,
+     "date": "2026-11-14",
+     "share": 0.765,
+     "estimate_id": "e67"
+    }
+   ],
+   "are": "disputed",
    "deaths": {
     "month": "2026-11",
     "best": null,
     "state": "unknown",
     "provisional": true
    },
-   "cell": "think-not-are"
+   "cell": "disputed"
   },
   {
    "week": "2026-11-23",
