@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>warnotwar.com</title>
+<meta name="description" content="War, peace, or the perpetual war sweet spot: one word, read live from the price of an oil fund.">
 <style>
   html, body {
     margin: 0; height: 100%;
@@ -68,13 +69,19 @@
     return `min(${vw.toFixed(2)}vw, 78vh)`;
   }
 
+  // the word on the page and what it should become. A refresh that leaves the
+  // word unchanged does not blink, and a fade always lands on the newest state.
+  let shown = null, want = {};
   function setMessage(text, color, size) {
     const el = document.getElementById("message");
+    want = { text, color, size: size || "" };
+    if (text === shown) { el.style.fontSize = want.size; return; }
+    shown = text;
     el.style.opacity = 0;
     setTimeout(() => {
-      el.textContent = text;
-      el.style.fontSize = size || "";
-      document.body.style.backgroundColor = color;
+      el.textContent = want.text;
+      el.style.fontSize = want.size;
+      document.body.style.backgroundColor = want.color;
       el.style.opacity = 1;
     }, 400);
   }
@@ -85,28 +92,37 @@
     else setMessage(MSG_MID, "#3a2f17");
   }
 
+  // the live quote, or null: a slow or blocked request gives up after five seconds
+  async function liveQuote() {
+    try {
+      const opts = AbortSignal.timeout ? { signal: AbortSignal.timeout(5000) } : {};
+      const data = await fetch(`https://finnhub.io/api/v1/quote?symbol=${TICKER}&token=${API_KEY}`, opts).then(r => r.json());
+      return data && data.c > 0 ? data.c : null;
+    } catch (e) { return null; }
+  }
+  // the last stored daily close from this site's own history, or null
+  async function lastClose() {
+    try {
+      const hist = await fetch("/history.json").then(r => r.json());
+      const last = hist[hist.length - 1];
+      return last && last.p > 0 ? last.p : null;
+    } catch (e) { return null; }
+  }
+
   async function fetchPrice() {
     // ?price=71.39 previews a size without waiting for the market
     const preview = Number(new URLSearchParams(location.search).get("price"));
     if (preview > 0) { render(preview); return; }
-    try {
-      const res = await fetch(`https://finnhub.io/api/v1/quote?symbol=${TICKER}&token=${API_KEY}`);
-      const data = await res.json();
-      const price = data.c; // current price
-      if (!price) throw new Error("no price");
-      render(price);
-    } catch (e) {
-      // live quote unavailable (rate limit, blocked request): fall back
-      // to the last stored daily close from this site's own history
-      try {
-        const hist = await fetch("/history.json").then(r => r.json());
-        const last = hist[hist.length - 1];
-        if (!last || !last.p) throw new Error("no history");
-        render(last.p);
-      } catch (e2) {
-        setMessage("Error", "#1a1a1a");
-      }
+    const live = liveQuote();
+    // first load: show the last close at once, so the page is never blank while the quote is on its way
+    if (shown === null) {
+      const close = await lastClose();
+      if (close && shown === null) render(close);
     }
+    const price = await live;
+    if (price) render(price);
+    else if (shown === null) setMessage("Error", "#1a1a1a");
+    // otherwise keep what is showing until the next try
   }
 
   fetchPrice();

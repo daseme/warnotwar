@@ -17,3 +17,10 @@ package.json
 package-lock.json
 .github
 .wrangler
+# build scripts, pipeline source and working notes: in the repo, not on the site
+/scripts/
+/oilflows/
+/research/
+UCDP_BRIEF.md
+FLOW_BUFFER_PRICE_BUILD_BRIEF.md
+OILFLOWS_INTEGRATION_BRIEF.md
