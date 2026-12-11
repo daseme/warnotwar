@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-04T09:47:36Z",
+  "generated_at_utc": "2026-12-11T09:23:41Z",
   "generated_from": "oilflows_daily_master.csv",
   "first_date": "2025-06-22",
-  "last_date": "2026-12-03",
+  "last_date": "2026-12-10",
   "baseline": {
     "start": "2025-07-01",
     "end": "2025-12-31",
     "index_value": 100
   },
   "latest_observation_dates": {
-    "hormuz": "2026-11-29",
+    "hormuz": "2026-12-06",
     "known_gulf_official": "2026-08-31",
     "core_official_exports": "2026-08-31",
-    "saudi_gulf_proxy": "2026-11-27",
-    "saudi_bypass_proxy": "2026-11-27",
-    "uae_gulf_proxy": "2026-11-27",
-    "uae_bypass_proxy": "2026-11-27",
-    "brent": "2026-12-01",
-    "bno": "2026-12-03"
+    "saudi_gulf_proxy": "2026-12-04",
+    "saudi_bypass_proxy": "2026-12-04",
+    "uae_gulf_proxy": "2026-12-04",
+    "uae_bypass_proxy": "2026-12-04",
+    "brent": "2026-12-08",
+    "bno": "2026-12-10"
   },
   "definitions": {
     "hormuz_tanker_count_index_7d": "7-day Hormuz tanker-count activity; 100 = Jul-Dec 2025 baseline.",
