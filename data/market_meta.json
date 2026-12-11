@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10T17:15:58Z",
+ "generated_at_utc": "2026-12-11T02:30:49Z",
  "schema_version": 1,
  "window_start": "2025-06-23",
  "war_start": "2026-02-28",
@@ -47,8 +47,8 @@
    "value": -6.97
   },
   "us10y": {
-   "date": "2026-12-08",
-   "value": 5.01
+   "date": "2026-12-09",
+   "value": 4.92
   }
  },
  "bno_brent_ratio_60obs_median": 0.5758,
