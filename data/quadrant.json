@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at_utc": "2026-12-11T02:30:49Z",
+ "generated_at_utc": "2026-12-11T02:56:39Z",
  "war_start": "2026-02-28",
  "rules": {
   "think": "BNO's last close of the week, read the way the front page reads it. Under $49 it says peace. Over $55 it says war. Between them is the perpetual war sweet spot.",
@@ -30,7 +30,7 @@
   "bno": "daily closes from Yahoo Finance, last 2026-12-09",
   "portwatch": "IMF PortWatch, seven-day tanker count at the strait, last 2026-11-29",
   "ledger": "the tracker figures we keep beside the U.S. statements, newest 2026-11-24",
-  "ucdp": "Uppsala, GED 26.1, Candidate 26.01 to 26.09, reaching 2026-09, pulled 2026-11-12"
+  "ucdp": "Uppsala, GED 26.1, Candidate 26.01 to 26.09, Candidate 26.0.10, reaching 2026-10, pulled 2026-12-10"
  },
  "deaths_months": [
   {
@@ -80,6 +80,12 @@
    "best": 22,
    "state": "quiet",
    "provisional": true
+  },
+  {
+   "month": "2026-10",
+   "best": 0,
+   "state": "quiet",
+   "provisional": true
   }
  ],
  "counts": {
@@ -96,10 +102,12 @@
   "neither": 0
  },
  "deaths_moves": {
-  "from_pull": "2026-11-11",
-  "to_pull": "2026-11-12",
+  "from_pull": "2026-11-12",
+  "to_pull": "2026-12-10",
   "moved": [],
-  "months_added": []
+  "months_added": [
+   "2026-10"
+  ]
  },
  "weeks_full": 40,
  "weeks_unplaced": [],
@@ -1279,8 +1287,8 @@
    "are": "shut",
    "deaths": {
     "month": "2026-10",
-    "best": null,
-    "state": "unknown",
+    "best": 0,
+    "state": "quiet",
     "provisional": true
    },
    "cell": "are-think"
@@ -1314,8 +1322,8 @@
    "are": "open",
    "deaths": {
     "month": "2026-10",
-    "best": null,
-    "state": "unknown",
+    "best": 0,
+    "state": "quiet",
     "provisional": true
    },
    "cell": "think-not-are"
@@ -1349,8 +1357,8 @@
    "are": "open",
    "deaths": {
     "month": "2026-10",
-    "best": null,
-    "state": "unknown",
+    "best": 0,
+    "state": "quiet",
     "provisional": true
    },
    "cell": "think-not-are"
@@ -1384,8 +1392,8 @@
    "are": "open",
    "deaths": {
     "month": "2026-10",
-    "best": null,
-    "state": "unknown",
+    "best": 0,
+    "state": "quiet",
     "provisional": true
    },
    "cell": "think-not-are"

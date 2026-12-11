@@ -1,23 +1,28 @@
 {
  "rule": "UCDP also gives a low and a high for each event. This site shows the best count only. Added up over a war, the low and the high do not always hold the best count between them, and UCDP's own yearly totals show the same. Kept here: every row whose high is below its best count or whose low is above it and that enters a sum the pages show, counted by entry; and in full, each row whose range misses its best count by 10 deaths or more.",
- "pulled": "2026-11-12",
- "versions": "GED 26.1, Candidate 26.01 to 26.09",
+ "pulled": "2026-12-10",
+ "versions": "GED 26.1, Candidate 26.01 to 26.09, Candidate 26.0.10",
  "in_the_files": {
   "reviewed_rows": 417968,
   "reviewed_broken": 5075,
-  "candidate_rows": 16633,
-  "candidate_broken": 64
+  "candidate_rows": 19027,
+  "candidate_broken": 72
  },
  "entries": {
+  "amhara": {
+   "rows": 15,
+   "low_above_best": 5,
+   "high_below_best": 30
+  },
   "balochistan": {
-   "rows": 4,
+   "rows": 5,
    "low_above_best": 1,
-   "high_below_best": 3
+   "high_below_best": 4
   },
   "burkinafaso": {
-   "rows": 58,
+   "rows": 59,
    "low_above_best": 60,
-   "high_below_best": 80
+   "high_below_best": 93
   },
   "congo": {
    "rows": 33,
@@ -25,9 +30,9 @@
    "high_below_best": 738
   },
   "ethiopia": {
-   "rows": 27,
-   "low_above_best": 7,
-   "high_below_best": 53
+   "rows": 9,
+   "low_above_best": 1,
+   "high_below_best": 21
   },
   "gaza": {
    "rows": 23,
@@ -45,9 +50,9 @@
    "high_below_best": 303
   },
   "mali": {
-   "rows": 33,
+   "rows": 34,
    "low_above_best": 7,
-   "high_below_best": 38
+   "high_below_best": 51
   },
   "myanmar": {
    "rows": 2,
@@ -60,9 +65,9 @@
    "high_below_best": 178
   },
   "pakistan": {
-   "rows": 201,
+   "rows": 202,
    "low_above_best": 61,
-   "high_below_best": 150
+   "high_below_best": 151
   },
   "somalia": {
    "rows": 15,
@@ -70,14 +75,14 @@
    "high_below_best": 10
   },
   "ukraine": {
-   "rows": 487,
+   "rows": 488,
    "low_above_best": 3409,
-   "high_below_best": 124616
+   "high_below_best": 126099
   },
   "yemen": {
-   "rows": 46,
+   "rows": 47,
    "low_above_best": 12,
-   "high_below_best": 51
+   "high_below_best": 52
   }
  },
  "rows": [
@@ -110,6 +115,7 @@
   {"id": 517243, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-10-10", "to": "2023-12-20", "low": 2102, "best": 2102, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 632018, "candidate": true, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2026-05-01", "to": "2026-05-31", "low": 6109, "best": 6109, "high": 4393, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 557312, "candidate": false, "country": "Russia (Soviet Union)", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2024-11-01", "to": "2024-11-30", "low": 2130, "best": 2221, "high": 632, "code_status": "Clear", "entries": ["ukraine"]},
+  {"id": 648947, "candidate": true, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2026-10-01", "to": "2026-10-31", "low": 5640, "best": 5640, "high": 4157, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 515964, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2024-02-18", "to": "2024-02-29", "low": 1263, "best": 1472, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 643870, "candidate": true, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2026-09-01", "to": "2026-09-30", "low": 5714, "best": 5714, "high": 4343, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 517244, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2024-01-01", "to": "2024-02-17", "low": 9569, "best": 9569, "high": 8268, "code_status": "Clear", "entries": ["ukraine"]},
@@ -157,9 +163,7 @@
   {"id": 509389, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-03-01", "to": "2023-03-31", "low": 834, "best": 834, "high": 728, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 615876, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2025-01-01", "to": "2025-12-31", "low": 105, "best": 105, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 615914, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-11-01", "to": "2023-11-30", "low": 102, "best": 102, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
-  {"id": 620072, "candidate": false, "country": "Mexico", "dyad": "Jalisco Cartel New Generation - Santa Rosa de Lima Cartel", "from": "2025-10-01", "to": "2025-12-31", "low": 0, "best": 221, "high": 123, "code_status": "Clear", "entries": []},
   {"id": 502987, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-11-15", "to": "2023-11-15", "low": 95, "best": 95, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
-  {"id": 611066, "candidate": false, "country": "Mexico", "dyad": "Jalisco Cartel New Generation, Sinaloa Cartel - Los Chapitos - Sinaloa Cartel - Los Mayos", "from": "2025-10-01", "to": "2025-12-31", "low": 0, "best": 160, "high": 65, "code_status": "Clear", "entries": []},
   {"id": 512768, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-08-01", "to": "2023-08-31", "low": 536, "best": 536, "high": 442, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 512776, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2022-06-12", "to": "2022-06-30", "low": 507, "best": 507, "high": 413, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 460928, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2022-11-01", "to": "2022-11-14", "low": 0, "best": 2060, "high": 1971, "code_status": "Clear", "entries": ["ukraine"]},
@@ -450,7 +454,7 @@
   {"id": 471024, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-03-02", "to": "2023-03-02", "low": 26, "best": 26, "high": 7, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 508979, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2022-11-12", "to": "2022-11-12", "low": 19, "best": 19, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 567773, "candidate": false, "country": "Israel", "dyad": "Government of Israel - Hamas", "from": "2024-05-01", "to": "2024-05-31", "low": 198, "best": 198, "high": 179, "code_status": "Clear", "entries": ["gaza"]},
-  {"id": 617339, "candidate": false, "country": "Ethiopia", "dyad": "Government of Ethiopia - Fano", "from": "2025-03-19", "to": "2025-03-28", "low": 0, "best": 32, "high": 13, "code_status": "Clear", "entries": ["ethiopia"]},
+  {"id": 617339, "candidate": false, "country": "Ethiopia", "dyad": "Government of Ethiopia - Fano", "from": "2025-03-19", "to": "2025-03-28", "low": 0, "best": 32, "high": 13, "code_status": "Clear", "entries": ["amhara"]},
   {"id": 460584, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2022-12-15", "to": "2022-12-15", "low": 51, "best": 51, "high": 33, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 470972, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-02-27", "to": "2023-02-27", "low": 18, "best": 18, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 474620, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-04-22", "to": "2023-04-22", "low": 42, "best": 42, "high": 24, "code_status": "Clear", "entries": ["ukraine"]},
@@ -487,6 +491,8 @@
   {"id": 499103, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-09-30", "to": "2023-09-30", "low": 13, "best": 13, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 512221, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2023-12-28", "to": "2023-12-28", "low": 13, "best": 13, "high": 0, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 512608, "candidate": false, "country": "Israel", "dyad": "Government of Israel - Hamas", "from": "2023-11-02", "to": "2023-11-02", "low": 29, "best": 16, "high": 16, "code_status": "Clear", "entries": ["gaza"]},
+  {"id": 645323, "candidate": true, "country": "Burkina Faso", "dyad": "IS - JNIM", "from": "2026-10-09", "to": "2026-10-12", "low": 13, "best": 13, "high": 0, "code_status": "Clear", "entries": ["burkinafaso"]},
+  {"id": 645325, "candidate": true, "country": "Mali", "dyad": "IS - JNIM", "from": "2026-10-09", "to": "2026-10-12", "low": 13, "best": 13, "high": 0, "code_status": "Clear", "entries": ["mali"]},
   {"id": 230349, "candidate": false, "country": "Mali", "dyad": "CMA - GATIA", "from": "2016-07-21", "to": "2016-07-22", "low": 12, "best": 12, "high": 0, "code_status": "Clear", "entries": ["mali"]},
   {"id": 460573, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2022-12-02", "to": "2022-12-02", "low": 69, "best": 69, "high": 57, "code_status": "Clear", "entries": ["ukraine"]},
   {"id": 460576, "candidate": false, "country": "Ukraine", "dyad": "Government of Russia (Soviet Union) - Government of Ukraine", "from": "2022-12-05", "to": "2022-12-05", "low": 46, "best": 46, "high": 34, "code_status": "Clear", "entries": ["ukraine"]},
