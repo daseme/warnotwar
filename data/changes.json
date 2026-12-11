@@ -3793,6 +3793,36 @@
    "tie": "ethiopia/russia/egov",
    "kind": "sources",
    "what": "Russia to government in Ethiopia: 3 sources added"
+  },
+  {
+   "date": "2026-12-10",
+   "commit": "dcbad4c",
+   "entry": "sudan",
+   "kind": "band",
+   "what": "Sudan: deaths band moved from tens of thousands a year to thousands a year"
+  },
+  {
+   "date": "2026-12-10",
+   "commit": "dcbad4c",
+   "entry": "amhara",
+   "kind": "entry",
+   "what": "Amhara entered"
+  },
+  {
+   "date": "2026-12-10",
+   "commit": "dcbad4c",
+   "entry": "amhara",
+   "tie": "amhara/turkey/egov",
+   "kind": "tie",
+   "what": "Türkiye to government in Amhara: entered, on the record"
+  },
+  {
+   "date": "2026-12-10",
+   "commit": "dcbad4c",
+   "entry": "amhara",
+   "tie": "amhara/uae/egov",
+   "kind": "tie",
+   "what": "UAE to government in Amhara: entered, reported"
   }
  ]
 }
