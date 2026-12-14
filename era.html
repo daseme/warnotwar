@@ -41,16 +41,22 @@
     text-align: center;
   }
   #info-link a {
+    position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     width: 20px; height: 20px;
-    border: 1px solid rgba(255,255,255,0.4);
+    border: 1px solid rgba(255,255,255,0.5);
     border-radius: 50%;
-    color: rgba(255,255,255,0.5);
+    color: rgba(255,255,255,0.65);
     font-family: monospace;
     font-size: 12px;
     text-decoration: none;
+  }
+  #info-link a::after {
+    content: "";
+    position: absolute;
+    inset: -10px;
   }
   #info-link a:hover {
     color: rgba(255,255,255,0.9);
@@ -96,7 +102,7 @@
   // the last stored daily close from this site's own history, or null
   async function lastClose() {
     try {
-      const hist = await fetch("/history.json").then(r => r.json());
+      const hist = await fetch("/history.json", { cache: "no-cache" }).then(r => r.json());
       const last = hist[hist.length - 1];
       return last && last.p > 0 ? last.p : null;
     } catch (e) { return null; }

@@ -51,23 +51,28 @@
     color: var(--ink); transition: background 0.25s ease, color 0.25s ease;
     font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
   }
-  nav.topnav a { position: relative; color: var(--ink); text-decoration: none; opacity: 0.62; transition: opacity 0.2s ease; white-space: nowrap; flex-shrink: 0; }
-  nav.topnav a::after { content: ''; position: absolute; left: 0; bottom: -3px; width: 0; height: 1px; background: var(--ink); transition: width 0.25s ease; }
+  nav.topnav a { position: relative; color: var(--ink); text-decoration: none; opacity: 0.62; transition: opacity 0.2s ease; white-space: nowrap; flex-shrink: 0; padding: 12px 0; }
+  nav.topnav a::after { content: ''; position: absolute; left: 0; bottom: 9px; width: 0; height: 1px; background: var(--ink); transition: width 0.25s ease; }
   nav.topnav a:hover { opacity: 1; }
   nav.topnav a:hover::after, nav.topnav a.here::after { width: 100%; }
   nav.topnav a.here { opacity: 1; }
   nav.topnav .spacer { flex: 1; }
   button.theme-toggle {
+    position: relative;
     font: inherit; letter-spacing: inherit; text-transform: inherit;
     background: none; border: 1px solid var(--ink-30); color: var(--ink);
-    padding: 4px 10px; cursor: pointer; border-radius: 999px; transition: background 0.2s ease;
+    padding: 4px 10px; cursor: pointer; border-radius: 999px;
+    white-space: nowrap; flex-shrink: 0;
+    transition: background 0.2s ease, transform 0.12s ease;
   }
+  button.theme-toggle::after { content: ''; position: absolute; inset: -8px -4px; }
   button.theme-toggle:hover { background: var(--ink-06); }
+  button.theme-toggle:active { transform: scale(0.96); }
 
   /* ---- hero ---- */
   .hero { width: 100%; max-width: 860px; text-align: center; padding-top: 56px; }
   .hero-kicker { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.6em; }
-  h1 { font-size: clamp(1.8rem, 4.2vw, 2.9rem); font-weight: 500; letter-spacing: -0.015em; line-height: 1.12; margin: 0 0 0.55em; text-align: center; }
+  h1 { font-size: clamp(1.8rem, 4.2vw, 2.9rem); font-weight: 500; letter-spacing: -0.015em; line-height: 1.12; margin: 0 0 0.55em; text-align: center; text-wrap: balance; }
   .subtitle { max-width: 640px; text-align: center; color: var(--ink-80); font-size: 1.08rem; line-height: 1.75; margin: 0 auto 1em; }
 
   #load-error {
@@ -80,7 +85,7 @@
   /* ---- sections ---- */
   section.panel { width: 100%; max-width: 1080px; margin-top: 96px; padding-top: 44px; border-top: 1px solid var(--ink-18); scroll-margin-top: 72px; }
   section.panel.first { margin-top: 2.6em; padding-top: 0; border-top: 0; }
-  h2 { font-size: 1.5rem; font-weight: 500; letter-spacing: -0.005em; margin: 0 0 0.35em; }
+  h2 { font-size: 1.5rem; font-weight: 500; letter-spacing: -0.005em; margin: 0 0 0.35em; text-wrap: balance; }
   .panel-sub { font-family: var(--mono); font-size: 11.5px; color: var(--ink-60); margin: 0 0 20px; line-height: 1.75; max-width: 78em; }
   h3 { font-family: var(--mono); font-weight: 500; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-60); margin: 28px 0 10px; }
   .prose { font-size: 1.02rem; line-height: 1.85; color: var(--ink-80); max-width: 46em; }
@@ -88,25 +93,29 @@
   blockquote.prose { margin: 18px 0; padding-left: 18px; border-left: 2px solid var(--gold); }
   blockquote.prose p { margin: 0 0 10px; }
   blockquote.prose .who { font-family: var(--mono); font-size: 10.5px; color: var(--ink-45); margin-right: 10px; }
-  .tally { font-size: clamp(1.3rem, 2.6vw, 1.7rem); font-weight: 500; line-height: 1.35; letter-spacing: -0.005em; color: var(--ink); max-width: 30em; margin: 0 0 0.4em; }
+  .tally { font-size: clamp(1.3rem, 2.6vw, 1.7rem); font-weight: 500; line-height: 1.35; letter-spacing: -0.005em; color: var(--ink); max-width: 30em; margin: 0 0 0.4em; text-wrap: balance; }
   .tally b { color: var(--danger); font-weight: 500; }
   .tally-sub { font-family: var(--mono); font-size: 11.5px; color: var(--ink-60); line-height: 1.75; max-width: 78em; margin: 0 0 28px; }
 
   /* ---- the square ---- */
   .square-wrap { display: grid; grid-template-columns: minmax(0, 520px) 1fr; gap: 36px; align-items: start; margin-top: 10px; }
   .square { width: 100%; aspect-ratio: 1 / 1; display: block; overflow: visible; }
-  .square text { font-family: var(--mono); fill: var(--ink-60); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .square text { font-family: var(--mono); fill: var(--ink-60); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; pointer-events: none; }
   .square text.cell { fill: var(--ink-80); letter-spacing: 0.04em; text-transform: none; font-size: 11px; }
-  .square text.cell.n { fill: var(--ink); font-family: var(--serif); font-size: 26px; letter-spacing: -0.01em; }
+  .square text.cell.n { fill: var(--ink); font-family: var(--serif); font-size: 26px; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+  .square text.cell.n.sub { font-size: 18px; }
   .square text.adam { fill: var(--ink); font-size: 12px; letter-spacing: 0.16em; }
   .square .grid { stroke: var(--ink-18); stroke-width: 1; fill: none; }
   .square .band { fill: var(--ink-06); }
-  .square .dot { fill: var(--danger); stroke: var(--bg); stroke-width: 2; }
-  .square .trail { fill: var(--ink-30); stroke: var(--bg); stroke-width: 1.5; }
-  .square .trail.hov { fill: var(--ink); }
+  .square .dot { fill: var(--danger); stroke: var(--bg); stroke-width: 2; cursor: pointer; }
+  .square .dot.disputed { fill: var(--bg); stroke: var(--danger); stroke-width: 2.5; }
+  .square .dot.hov, .square .dot:focus-visible { stroke: var(--ink); stroke-width: 2.5; outline: none; }
+  .square .trail { fill: var(--ink-30); stroke: var(--bg); stroke-width: 1.5; cursor: pointer; }
+  .square .trail.hov, .square .trail:focus-visible { fill: var(--ink); stroke: var(--bg); stroke-width: 1.5; outline: none; }
   .square .trail.disputed { fill: var(--bg); stroke: var(--ink-30); }
+  .square .trail.disputed.hov, .square .trail.disputed:focus-visible { fill: var(--bg); stroke: var(--ink); stroke-width: 2; outline: none; }
   .square .axis { stroke: var(--ink-30); stroke-width: 1; }
-  .legend { font-family: var(--mono); font-size: 11px; color: var(--ink-60); line-height: 1.8; }
+  .legend { font-family: var(--mono); font-size: 11px; color: var(--ink-60); line-height: 1.8; font-variant-numeric: tabular-nums; }
   .legend .now { font-family: var(--serif); font-size: 1.25rem; color: var(--ink); line-height: 1.4; margin: 0 0 14px; }
   .legend .now b { font-weight: 500; color: var(--danger); }
   .legend dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; }
@@ -117,7 +126,7 @@
   .strip-wrap { margin-top: 36px; overflow-x: auto; }
   .strip { display: block; width: 100%; min-width: 640px; height: auto; overflow: visible; }
   .strip rect.w { stroke: var(--bg); stroke-width: 1.5; cursor: pointer; }
-  .strip rect.w:hover { stroke: var(--ink); }
+  .strip rect.w:hover, .strip rect.w.hov, .strip rect.w:focus-visible { stroke: var(--ink); outline: none; }
   .strip rect.c-are-think { fill: var(--danger); }
   .strip rect.c-are-not-think { fill: var(--rate); }
   .strip rect.c-are-sweet { fill: url(#hatch-danger); }
@@ -127,16 +136,16 @@
   .strip rect.c-disputed { fill: url(#hatch-ink); }
   .strip rect.c-none { fill: var(--ink-06); }
   .strip rect.d-war { fill: var(--ink-80); }
-  .strip rect.d-fighting { fill: var(--ink-45); }
+  .strip rect.d-fighting { fill: var(--ink-30); }
   .strip rect.d-quiet { fill: var(--ink-10); }
   .strip rect.d-unknown { fill: none; stroke: var(--ink-18); stroke-dasharray: 2 2; }
-  .strip rect.prov { opacity: 0.6; }
+  .strip rect.prov { opacity: 0.82; }
   .strip rect.partial { opacity: 0.55; }
   .strip rect.sig { fill: var(--bg); opacity: 0.85; pointer-events: none; }
   .strip text { font-family: var(--mono); fill: var(--ink-60); font-size: 10px; letter-spacing: 0.06em; }
   .strip text.dm { pointer-events: none; fill: var(--ink-80); }
   .strip text.dm-war { fill: var(--bg); }
-  .strip text.dm-fighting { fill: var(--bg); }
+  .strip text.dm-fighting { fill: var(--ink); }
   .strip text.dm-unknown { fill: var(--ink-45); }
   .strip text.row { text-transform: uppercase; letter-spacing: 0.1em; fill: var(--ink-45); }
   .strip line.sep { stroke: var(--ink-30); stroke-width: 1; stroke-dasharray: 3 3; }
@@ -151,18 +160,20 @@
   .keys i.open-sweet { background: repeating-linear-gradient(135deg, var(--gold) 0 2px, transparent 2px 5px); }
   .keys i.neither { background: var(--ink-18); }
   .keys i.disputed { background: repeating-linear-gradient(135deg, var(--ink-30) 0 2px, transparent 2px 5px); }
-  .tip { position: fixed; z-index: 80; pointer-events: none; display: none; max-width: 320px; padding: 10px 12px; font-family: var(--mono); font-size: 11px; line-height: 1.65; color: var(--ink); background: var(--bg-raise); border: 1px solid var(--ink-18); box-shadow: 0 6px 24px rgba(0,0,0,0.08); }
+  .tip { position: fixed; z-index: 80; pointer-events: none; display: none; max-width: min(320px, calc(100vw - 24px)); padding: 10px 12px; font-family: var(--mono); font-size: 11px; line-height: 1.65; color: var(--ink); background: var(--bg-raise); border: 1px solid var(--ink-18); box-shadow: 0 6px 24px rgba(0,0,0,0.08); }
+  [data-theme="ink"] .tip { box-shadow: 0 8px 28px rgba(0,0,0,0.45); }
   .tip b { font-weight: 500; }
 
   /* ---- the tally of cells ---- */
   .cells { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0; border-top: 1px solid var(--ink-18); border-left: 1px solid var(--ink-18); }
   .cells li { border-right: 1px solid var(--ink-18); border-bottom: 1px solid var(--ink-18); padding: 16px 18px 14px; }
-  .cells .big { font-family: var(--serif); font-size: 1.9rem; font-weight: 500; letter-spacing: -0.01em; line-height: 1.1; color: var(--ink); }
+  .cells .big { font-family: var(--serif); font-size: 1.9rem; font-weight: 500; letter-spacing: -0.01em; line-height: 1.1; color: var(--ink); font-variant-numeric: tabular-nums; }
   .cells .big small { font-size: 0.95rem; color: var(--ink-60); font-weight: 400; margin-left: 6px; }
   .cells .w { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-60); margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
   .cells .t { font-size: 0.98rem; line-height: 1.6; color: var(--ink-80); margin-top: 8px; }
 
-  table.weeks { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 11px; margin-top: 10px; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 10px; }
+  table.weeks { width: 100%; min-width: 580px; border-collapse: collapse; font-family: var(--mono); font-size: 11px; font-variant-numeric: tabular-nums; }
   table.weeks th, table.weeks td { text-align: left; padding: 6px 14px 6px 0; border-bottom: 1px solid var(--ink-10); vertical-align: top; font-weight: normal; }
   table.weeks th { color: var(--ink-45); text-transform: uppercase; letter-spacing: 0.08em; font-size: 10px; }
 
@@ -185,13 +196,16 @@
   /* ---- testing menu: the pages still being built sit under one dropdown ---- */
   nav.topnav { overflow: visible; }
   nav.topnav details.testing { position: relative; flex-shrink: 0; }
-  nav.topnav details.testing summary { list-style: none; cursor: pointer; color: var(--ink); opacity: 0.62; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; transition: opacity 0.2s ease; }
+  nav.topnav details.testing summary { list-style: none; cursor: pointer; color: var(--ink); opacity: 0.62; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; padding: 12px 0; transition: opacity 0.2s ease; }
   nav.topnav details.testing summary::-webkit-details-marker { display: none; }
   nav.topnav details.testing summary::after { content: '\25BE'; font-size: 10px; }
   nav.topnav details.testing summary:hover, nav.topnav details.testing[open] summary, nav.topnav details.testing.here summary { opacity: 1; }
-  nav.topnav details.testing .menu { position: absolute; top: calc(100% + 14px); left: -14px; min-width: 190px; display: flex; flex-direction: column; gap: 12px; padding: 14px 16px; background: var(--bg-raise, var(--bg)); border: 1px solid var(--ink-18); z-index: 60; }
+  nav.topnav details.testing .menu { position: absolute; top: calc(100% + 4px); left: -14px; min-width: 190px; display: flex; flex-direction: column; gap: 6px; padding: 10px 16px; background: var(--bg-raise, var(--bg)); border: 1px solid var(--ink-18); z-index: 60; }
+  nav.topnav details.testing .menu a { padding: 4px 0; }
+  nav.topnav details.testing .menu a::after { bottom: 1px; }
   @media (max-width: 720px) {
-    nav.topnav { overflow-x: auto; overflow-y: hidden; }
+    nav.topnav { gap: 14px; padding: 0 16px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+    nav.topnav::-webkit-scrollbar { display: none; }
     nav.topnav details.testing[open] { display: inline-flex; align-items: center; gap: 14px; }
     nav.topnav details.testing .menu { position: static; flex-direction: row; gap: 14px; min-width: 0; padding: 0; border: 0; background: none; }
   }
@@ -239,7 +253,7 @@
   <p class="tally" id="tally"></p>
   <p class="tally-sub" id="tally-sub"></p>
   <div class="square-wrap">
-    <svg class="square" id="square" viewBox="0 0 520 520" role="img" aria-labelledby="square-title"><title id="square-title">The quadrant: the strait across, the market up</title></svg>
+    <svg class="square" id="square" viewBox="0 0 520 520" role="group" aria-labelledby="square-title"><title id="square-title">The quadrant: the strait across, the market up</title></svg>
     <div class="legend" id="legend"></div>
   </div>
 </section>
@@ -247,7 +261,7 @@
 <section class="panel" id="weeks">
   <h2 id="weeks-h">All the weeks, since you asked</h2>
   <p class="panel-sub" id="weeks-sub"></p>
-  <div class="strip-wrap"><svg class="strip" id="strip"></svg></div>
+  <div class="strip-wrap"><svg class="strip" id="strip" role="group" aria-label="Weekly quadrant classification and monthly deaths strip"></svg></div>
   <div class="keys" id="keys"></div>
   <p class="prose" id="second-count"></p>
   <p class="tally-sub" id="moved"></p>
@@ -285,7 +299,7 @@
   <h3>Sources</h3>
   <p class="prose" id="rule-sources"></p>
   <h3>The table</h3>
-  <table class="weeks" id="table"></table>
+  <div class="table-wrap"><table class="weeks" id="table"></table></div>
   </details>
 </section>
 
@@ -310,7 +324,7 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
   const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
   const num = n => n < WORDS.length ? WORDS[n] : String(n);
   let Q, HIST = null;
-  try { HIST = await fetch('/history.json').then(r => r.ok ? r.json() : null); } catch (e) {}
+  try { HIST = await fetch('/history.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null); } catch (e) {}
   try { Q = await fetch('/data/quadrant.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('http ' + r.status); return r.json(); }); }
   catch (e) { const el = $('#load-error'); el.style.display = 'block'; el.textContent = 'The data did not load: ' + e.message; return; }
 
@@ -332,7 +346,7 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
   const straitNow = !cur.strait ? '' : cur.strait.source === 'ledger'
     ? `${cur.strait.tracker} counts ${cur.strait.mbd} million barrels a day leaving the strait, ${pct(cur.strait.share)} of what left before, ${cur.strait.basis === 'monthly' ? `its ${monl(cur.strait.date)} average` : `as of ${fd(cur.strait.date)}`}. `
     : `Ship signals near the strait are at ${pct(cur.strait.share)} of a normal week. `;
-  const straitSays = cur.are === 'disputed' ? `${cur.strait_against.map(a => `${a.tracker} counts ${a.mbd}`).join(', ')}. They fall on either side of the line. `
+  const straitSays = cur.are === 'disputed' ? `${cur.strait_against.map(a => `${a.tracker} counts ${a.mbd} million barrels a day as of ${fd(a.date)}`).join('; ')}. They fall on either side of the line. `
     : cur.are === 'shut' ? 'That is shut. ' : cur.are === 'open' ? 'That is open. '
     : cur.strait_last ? `No tracker has published a figure for the strait in three weeks. The last was ${cur.strait_last.tracker}, ${cur.strait_last.mbd} million barrels a day on ${fd(cur.strait_last.date)}. ` : '';
   const deathsNow = cur.deaths.state === 'unknown' ? `Uppsala has not counted ${monl(cur.deaths.month)}.` : `Uppsala counts ${cur.deaths.best.toLocaleString('en-US')} dead in the Iran war in ${monl(cur.deaths.month)}.`;
@@ -341,7 +355,8 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
   /* ---- the square: x = strait share of normal, y = BNO ---- */
   (function square() {
     const S = 520, P = { l: 54, r: 34, t: 34, b: 54 }, w = S - P.l - P.r, h = S - P.t - P.b;
-    const xmax = 1.2, ymin = 30, ymax = 75;
+    const bnos = W.map(wk => wk.bno).filter(v => v != null);
+    const xmax = 1.2, ymin = Math.min(30, Math.floor(Math.min(...bnos, 30) / 5) * 5), ymax = Math.max(75, Math.ceil(Math.max(...bnos, 75) / 5) * 5);
     const X = v => P.l + Math.min(v, xmax) / xmax * w, Y = v => P.t + (1 - (Math.max(ymin, Math.min(ymax, v)) - ymin) / (ymax - ymin)) * h;
     let s = '';
     // the sweet spot band and the quadrant lines
@@ -357,7 +372,10 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
     s += lab(P.l + w - 14, P.t + 40, 'we are not at war', 'but we think we are', c['think-not-are'] || 0, 'end');
     s += lab(P.l + 14, P.t + h - 46, 'we are at war', 'and we think we are not', c['are-not-think'] || 0, 'start');
     s += lab(P.l + w - 14, P.t + h - 46, 'we are not at war', 'and we think we are not', c['neither'] || 0, 'end');
-    s += `<text class="cell" x="${X(T.strait_open_share) - 10}" y="${(Y(T.bno_low) + Y(T.bno_high)) / 2 + 4}" text-anchor="end">perpetual war sweet spot · ${(c['are-sweet'] || 0) + (c['open-sweet'] || 0)} weeks</text>`;
+    const bandMid = (Y(T.bno_low) + Y(T.bno_high)) / 2;
+    s += `<text class="cell n sub" x="${X(T.strait_open_share) - 12}" y="${bandMid + 6}" text-anchor="end">${c['are-sweet'] || 0}</text>`;
+    s += `<text class="cell n sub" x="${X(T.strait_open_share) + 12}" y="${bandMid + 6}" text-anchor="start">${c['open-sweet'] || 0}</text>`;
+    s += `<text class="cell" x="${P.l + w - 14}" y="${bandMid - 4}" text-anchor="end">perpetual war</text><text class="cell" x="${P.l + w - 14}" y="${bandMid + 11}" text-anchor="end">sweet spot</text>`;
     // Adam's grid: are / are not across the top, think / think not down the side
     const xs = X(T.strait_open_share), yh = Y(T.bno_high), yl = Y(T.bno_low), xr = P.l + w + 18;
     s += `<text class="adam" x="${(P.l + xs) / 2}" y="${P.t - 12}" text-anchor="middle">are</text><text class="adam" x="${(xs + P.l + w) / 2}" y="${P.t - 12}" text-anchor="middle">are not</text>`;
@@ -369,10 +387,10 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
     s += `<text x="${P.l - 8}" y="${Y(T.bno_low) + 4}" text-anchor="end">${T.bno_low}</text><text x="${P.l - 8}" y="${Y(T.bno_high) + 4}" text-anchor="end">${T.bno_high}</text><text x="${P.l - 8}" y="${Y(ymax) + 10}" text-anchor="end">${ymax}</text><text x="${P.l - 8}" y="${Y(ymin)}" text-anchor="end">${ymin}</text>`;
     // the trail of weeks, then this week
     const pts = W.filter(w => w.strait && w.bno != null), cur_w = W[W.length - 1];
-    s += pts.filter(w => w !== cur_w).map(w => `<circle class="trail${w.are === 'disputed' ? ' disputed' : ''}" data-i="${W.indexOf(w)}" cx="${X(w.strait.share)}" cy="${Y(w.bno)}" r="4"><title>${esc(fd(w.week))}: ${esc(CELLS[w.cell] || '')}</title></circle>`).join('');
+    s += pts.filter(w => w !== cur_w).map(w => `<circle class="trail${w.are === 'disputed' ? ' disputed' : ''}" data-i="${W.indexOf(w)}" tabindex="0" role="button" aria-label="Week of ${esc(fdy(w.week))}: ${esc(CELLS[w.cell] || 'not placed')}" cx="${X(w.strait.share)}" cy="${Y(w.bno)}" r="4"/>`).join('');
     // the big dot is this week, and only when this week has a strait reading
-    if (pts.includes(cur_w)) s += `<circle class="dot" data-i="${W.indexOf(cur_w)}" cx="${X(cur_w.strait.share)}" cy="${Y(cur_w.bno)}" r="7"/>`;
-    $('#square').innerHTML += s;
+    if (pts.includes(cur_w)) s += `<circle class="dot${cur_w.are === 'disputed' ? ' disputed' : ''}" data-i="${W.indexOf(cur_w)}" tabindex="0" role="button" aria-label="This week, ${esc(fdy(cur_w.week))}: ${esc(CELLS[cur_w.cell] || 'not placed')}" cx="${X(cur_w.strait.share)}" cy="${Y(cur_w.bno)}" r="7"/>`;
+    $('#square').insertAdjacentHTML('beforeend', s);
     const l = $('#legend');
     l.innerHTML = `<p class="now">${pts.includes(cur_w) ? 'The big red dot is this week. ' : 'This week has no strait reading yet, so it has no dot. '}The small marks are every full week since the war began on <b>${esc(fdy(Q.war_start))}</b>.</p>
       <dl>
@@ -399,7 +417,7 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
       const x = X(i);
       const m = w.deaths.month;
       if (i === 0 || brk[i]) { s += `<text x="${x}" y="12">${MON[Number(m.slice(5)) - 1]}</text>`; }
-      s += `<rect class="w c-${w.cell || 'none'}${w.partial ? ' partial' : ''}" data-i="${i}" x="${x}" y="22" width="${cw}" height="${h1}"/>`;
+      s += `<rect class="w c-${w.cell || 'none'}${w.partial ? ' partial' : ''}" data-i="${i}" tabindex="0" role="button" aria-label="Week of ${esc(fdy(w.week))}: ${esc(CELLS[w.cell] || 'not placed')}" x="${x}" y="22" width="${cw}" height="${h1}"/>`;
       if (w.strait && w.strait.source === 'portwatch') s += `<rect class="sig" x="${x}" y="${22 + h1 - 4}" width="${cw}" height="4"/>`;
     });
     // deaths are counted by the month, so one bar runs the length of each month
@@ -407,42 +425,68 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
     W.forEach((w, i) => { const last = runs[runs.length - 1]; if (last && (last.d.month === w.deaths.month || (last.d.state === 'unknown' && w.deaths.state === 'unknown'))) last.n++; else runs.push({ i, n: 1, d: w.deaths }); });
     runs.forEach((m, k) => {
       const x = X(m.i), wd = X(m.i + m.n - 1) + cw - x, y = 22 + h1 + gap, d = m.d;
-      s += `<rect class="w d-${d.state}${d.provisional && d.state !== 'unknown' ? ' prov' : ''}" data-m="${k}" x="${x}" y="${y}" width="${wd}" height="${h2}"/>`;
+      s += `<rect class="w d-${d.state}${d.provisional && d.state !== 'unknown' ? ' prov' : ''}" data-m="${k}" tabindex="0" role="button" aria-label="${d.state === 'unknown' ? `From ${esc(monl(d.month))} ${d.month.slice(0, 4)}: not counted` : `${esc(monl(d.month))} ${d.month.slice(0, 4)}: ${d.best.toLocaleString('en-US')} deaths`}" x="${x}" y="${y}" width="${wd}" height="${h2}"/>`;
       if (wd >= 30) s += `<text class="dm dm-${d.state}" x="${x + wd / 2}" y="${y + h2 / 2 + 3.5}" text-anchor="middle">${d.state === 'unknown' ? 'not counted' : d.best.toLocaleString('en-US')}</text>`;
     });
     const svg = $('#strip');
     svg.setAttribute('viewBox', `0 0 ${width} ${H}`);
+    if (width > 1080) svg.style.minWidth = width + 'px';
     svg.innerHTML = s;
     $('#keys').innerHTML = ['are-think', 'are-sweet', 'are-not-think', 'think-not-are', 'open-sweet', 'neither'].concat(Q.counts.disputed ? ['disputed'] : []).map(k => `<span><i class="${k}"></i>${esc(CELLS[k])} · ${Q.counts[k] || 0} ${(Q.counts[k] || 0) === 1 ? 'week' : 'weeks'}</span>`).join('')
       + (W.some(w => w.strait && w.strait.source === 'portwatch') ? `<span><i style="border-bottom:4px solid var(--bg);background:var(--ink-30)"></i>read from ship signals, no tracker figure</span>` : '');
-    // hover
+    // hover, tap, keyboard focus and cross-highlight between square and strip
     const tip = $('#tip');
-    const show = (i, ev) => {
-      const w = W[i];
-      tip.innerHTML = `<b>week of ${esc(fdy(w.week))}</b>${w.partial ? ' (so far)' : ''}<br>${esc(CELLS[w.cell] || 'not placed')}<br>market: BNO ${w.bno != null ? w.bno.toFixed(2) : '–'}, ${THINK[w.think] || '–'}${w.days ? ` (${w.days.peace} peace, ${w.days.sweet} sweet spot, ${w.days.war} war days)` : ''}<br>strait: ${esc(strait(w))}<br>${esc(deathsLine(w))}`;
+    let activeIdx = null;
+    const clearHov = () => {
+      if (activeIdx === null) return;
+      for (const el of document.querySelectorAll(`[data-i="${activeIdx}"]`)) el.classList.remove('hov');
+      activeIdx = null;
+    };
+    const hideTip = () => { tip.style.display = 'none'; clearHov(); };
+    const placeTip = (x, y) => {
       tip.style.display = 'block';
       const r = tip.getBoundingClientRect();
-      tip.style.left = Math.min(ev.clientX + 14, innerWidth - r.width - 12) + 'px';
-      tip.style.top = Math.min(ev.clientY + 14, innerHeight - r.height - 12) + 'px';
+      tip.style.left = Math.max(12, Math.min(x, innerWidth - r.width - 12)) + 'px';
+      tip.style.top = Math.max(12, Math.min(y, innerHeight - r.height - 12)) + 'px';
+    };
+    const posOf = (el, ev) => {
+      if (ev && typeof ev.clientX === 'number' && (ev.clientX || ev.clientY)) return [ev.clientX + 14, ev.clientY + 14];
+      const b = el.getBoundingClientRect();
+      return [b.left + b.width / 2 + 10, b.bottom + 10];
+    };
+    const show = (i, el, ev) => {
+      if (activeIdx !== i) {
+        clearHov();
+        activeIdx = i;
+        for (const match of document.querySelectorAll(`[data-i="${i}"]`)) match.classList.add('hov');
+      }
+      const w = W[i];
+      tip.innerHTML = `<b>week of ${esc(fdy(w.week))}</b>${w.partial ? ' (so far)' : ''}<br>${esc(CELLS[w.cell] || 'not placed')}<br>market: BNO ${w.bno != null ? w.bno.toFixed(2) : '–'}, ${THINK[w.think] || '–'}${w.days ? ` (${w.days.peace} peace, ${w.days.sweet} sweet spot, ${w.days.war} war days)` : ''}<br>strait: ${esc(strait(w))}<br>${esc(deathsLine(w))}`;
+      placeTip(...posOf(el, ev));
     };
     for (const el of document.querySelectorAll('[data-m]')) {
       const d = runs[Number(el.dataset.m)].d;
       const showM = ev => {
+        clearHov();
         tip.innerHTML = d.state === 'unknown' ? `<b>From ${esc(monl(d.month))} ${d.month.slice(0, 4)}</b><br>Uppsala has not counted these weeks yet.` : `<b>${esc(monl(d.month))} ${d.month.slice(0, 4)}</b><br>Uppsala counts ${d.best.toLocaleString('en-US')} dead in the Iran war${d.provisional ? ', provisional' : ''}.`;
-        tip.style.display = 'block';
-        const r = tip.getBoundingClientRect();
-        tip.style.left = Math.min(ev.clientX + 14, innerWidth - r.width - 12) + 'px';
-        tip.style.top = Math.min(ev.clientY + 14, innerHeight - r.height - 12) + 'px';
+        placeTip(...posOf(el, ev));
       };
       el.addEventListener('mousemove', showM);
-      el.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
-      el.addEventListener('click', showM);
+      el.addEventListener('mouseleave', hideTip);
+      el.addEventListener('click', ev => { ev.stopPropagation(); showM(ev); });
+      el.addEventListener('focus', () => showM(null));
+      el.addEventListener('blur', hideTip);
     }
     for (const el of document.querySelectorAll('[data-i]')) {
-      el.addEventListener('mousemove', ev => show(Number(el.dataset.i), ev));
-      el.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
-      el.addEventListener('click', ev => show(Number(el.dataset.i), ev));
+      const idx = Number(el.dataset.i);
+      el.addEventListener('mousemove', ev => show(idx, el, ev));
+      el.addEventListener('mouseleave', hideTip);
+      el.addEventListener('click', ev => { ev.stopPropagation(); show(idx, el, ev); });
+      el.addEventListener('focus', () => show(idx, el, null));
+      el.addEventListener('blur', hideTip);
     }
+    document.addEventListener('click', e => { if (!e.target.closest('[data-i],[data-m]')) hideTip(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') hideTip(); });
   })();
 
   /* ---- the tally of cells ---- */
@@ -452,7 +496,7 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
   /* ---- the second count, with the sweet spot read as the market thinking war ---- */
   (function second() {
     const c2 = Q.counts_sweet_as_think, c = Q.counts;
-    $('#second-count').innerHTML = `<strong>Counted another way.</strong> Adam drew four boxes. The heuristic has three answers. So ${(c['are-sweet'] || 0) + (c['open-sweet'] || 0)} weeks land in neither. If the sweet spot means we think we are at war, which is what the phrase says, then ${esc(CELLS['are-think'])} is <strong>${c2['are-think']} of ${full.length} weeks</strong>. Up from ${c['are-think'] || 0}.`;
+    $('#second-count').innerHTML = `<strong>Counted another way.</strong> Adam drew four boxes. The heuristic has three answers. So ${(c['are-sweet'] || 0) + (c['open-sweet'] || 0)} weeks sit between them. If the sweet spot means we think we are at war, which is what the phrase says, then &ldquo;${esc(CELLS['are-think'])}&rdquo; is <strong>${c2['are-think']} of ${full.length} weeks</strong>. Up from ${c['are-think'] || 0}.`;
     const m = Q.deaths_moves;
     if (m && (m.moved.length || m.months_added.length)) {
       const mv = m.moved.map(x => `${MON[Number(x.month.slice(5)) - 1]} ${x.from.toLocaleString('en-US')} to ${x.to.toLocaleString('en-US')}`);
@@ -472,25 +516,29 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
     const DM = Q.deaths_months || [];
     const p = [];
     const Cap = s => s[0].toUpperCase() + s.slice(1);
-    // weeks named by their Monday: "12 Oct", "12 Oct and 19 Oct", "12 Oct to 2 Nov" for a run, else a list
+    const joinList = arr => arr.length < 2 ? arr.join('') : arr.length === 2 ? arr.join(' and ') : `${arr.slice(0, -1).join(', ')} and ${arr[arr.length - 1]}`;
+    // runs of 3+ weeks use Monday to Sunday ("12 Oct to 8 Nov"); shorter lists name each week's Monday
     const weekList = ws => {
-      const run = ws.every((w, i) => i === 0 || W.indexOf(w) === W.indexOf(ws[i - 1]) + 1), d = ws.map(w => fd(w.week));
-      return d.length < 3 ? d.join(' and ') : run ? `${d[0]} to ${d[d.length - 1]}` : `${d.slice(0, -1).join(', ')} and ${d[d.length - 1]}`;
+      const run = ws.every((w, i) => i === 0 || W.indexOf(w) === W.indexOf(ws[i - 1]) + 1);
+      if (ws.length >= 3 && run) return `${fd(ws[0].week)} to ${fd(ws[ws.length - 1].to)}`;
+      return `${ws.length === 1 ? 'the week of ' : 'the weeks of '}${joinList(ws.map(w => fd(w.week)))}`;
     };
     const lastAre = full[full.length - 1].are;
     const lastOpenIdx = full.map(w => w.are).lastIndexOf('open'), shutSince = lastOpenIdx >= 0 && lastAre === 'shut';
     p.push(`<p><strong>The strait has been shut ${shut.length} of ${full.length} weeks.</strong>${open.length ? ` The ${open.length === 1 ? 'one open week was' : num(open.length) + ' open weeks were'} ${weekList(open)}.` : ''}${disputed.length ? ` In ${num(disputed.length)} more, ${weekList(disputed)}, the trackers disagreed.` : ''}${shutSince ? ' Then it shut again.' : ''}</p>`);
     const warShut = warCalls.filter(w => w.are === 'shut').length, warOpen = warCalls.filter(w => w.are === 'open').length, warDisp = warCalls.filter(w => w.are === 'disputed').length;
-    p.push(`<p><strong>The heuristic has not cried wolf much.</strong> It said war for ${warCalls.length} weeks. The strait was shut in ${warShut} of them.${warOpen ? ` It was open in ${num(warOpen)}.` : ''}${warDisp ? ` In ${num(warDisp)} the trackers disagreed.` : ''}</p>`);
+    const wolfHead = warOpen === 0 ? 'The heuristic has not cried wolf.' : warOpen / warCalls.length < 0.15 ? 'The heuristic has not cried wolf much.' : `The heuristic has cried wolf ${num(warOpen)} ${warOpen === 1 ? 'time' : 'times'}.`;
+    p.push(`<p><strong>${wolfHead}</strong> It said war for ${num(warCalls.length)} weeks. The strait was shut in ${num(warShut)} of them.${warOpen ? ` It was open in ${num(warOpen)}.` : ''}${warDisp ? ` In ${num(warDisp)} the trackers disagreed.` : ''}</p>`);
     const backToPeace = firstWar ? full.filter(w => w.think === 'peace' && w.are === 'shut' && w.week > firstWar.week).length : 0;
     const longAfter = firstWar ? lags.filter(l => l.from > firstWar.week).reduce((a, l) => l.weeks > (a ? a.weeks : 0) ? l : a, null) : null;
     if (firstNotPeace) p.push(`<p><strong>The heuristic is slow.</strong> The war started ${fd(Q.war_start)}. It took ${wks(wk(Q.war_start, firstNotPeace.bno_date))} to leave peace${firstWar ? ` and ${wks(wk(Q.war_start, firstWar.bno_date))} to say war` : ''}.${backToPeace ? ` Then the strait stayed shut and it went back to peace anyway. ${Cap(num(backToPeace))} ${backToPeace === 1 ? 'week' : 'weeks'} of that.${longAfter && longAfter.weeks > 1 ? ` ${Cap(num(longAfter.weeks))} in a row, from ${fd(longAfter.from)} to ${fd(longAfter.to)}.` : ''}` : ''}</p>`);
     const lastWarIdx = DM.map(m => m.state).lastIndexOf('war');
     const warM = DM.filter(m => m.state === 'war'), afterM = lastWarIdx < 0 ? [] : DM.slice(lastWarIdx + 1);
     const n = v => v.toLocaleString('en-US');
-    const lastFull = full[full.length - 1], lastM = DM[DM.length - 1];
+    const warInQuiet = firstWar && full.some(w => w.think === 'war' && w.deaths.state !== 'war' && w.deaths.state !== 'unknown' && w.week > firstWar.week);
+    const straitAfter = open.length ? (lastAre === 'shut' ? 'The strait stayed shut for months, opened briefly, and shut again.' : 'The strait stayed shut for months before opening.') : (lastAre === 'shut' ? 'The strait is still shut.' : '');
     if (warM.length && afterM.length) {
-      p.push(`<p><strong>${warM.map((m, i) => `${monl(m.month)}: ${n(m.best)}${i === 0 ? ' dead' : ''}.`).join(' ')}</strong> The strait shuts. Eventually the heuristic says war. Now take away the dying. ${afterM.map(m => `${monl(m.month)}: ${n(m.best)}.`).join(' ')} ${lastAre === 'shut' ? 'The strait is still shut.' : lastAre === 'open' ? 'The strait is open again.' : ''}${longAfter && longAfter.weeks > 1 ? ` It says peace for ${num(longAfter.weeks)} weeks running.` : ''}${lastFull.think === 'war' && lastM.state !== 'war' ? ' Then it says war again, with almost nobody dying.' : ''} So what is it counting?</p>`);
+      p.push(`<p><strong>${warM.map((m, i) => `${monl(m.month)}: ${n(m.best)}${i === 0 ? ' dead' : ''}.`).join(' ')}</strong> The strait shuts. Eventually the heuristic says war. Now take away the dying. ${afterM.map(m => `${monl(m.month)}: ${n(m.best)}.`).join(' ')}${straitAfter ? ' ' + straitAfter : ''}${longAfter && longAfter.weeks > 1 ? ` It says peace for ${num(longAfter.weeks)} weeks running.` : ''}${warInQuiet ? ' Then it says war again, with almost nobody dying.' : ''} So what is it counting?</p>`);
     } else {
       p.push(`<p><strong>The dead.</strong> ${DM.map(m => `${monl(m.month)}: ${n(m.best)}.`).join(' ')}</p>`);
     }
@@ -514,10 +562,10 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
       const back = trips.filter(t => t.done && t.open === 0), cur = trips.find(t => !t.done);
       const TIMES = ['never', 'once', 'twice', 'three times', 'four times', 'five times', 'six times'], ORD = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh'];
       if (back.length) {
-        let t5 = `<p><strong>The strait stayed shut.</strong> The heuristic called war and called it off ${TIMES[back.length] || back.length + ' times'} anyway.`;
+        let t5 = `<p><strong>It called war off ${TIMES[back.length] || back.length + ' times'} while the strait stayed shut.</strong>`;
         if (cur) {
           const months = [...new Set(cur.openWeeks.map(k => monl(k)))];
-          t5 += ` It is calling it a ${ORD[trips.indexOf(cur)] || 'further'} time now. This one has lasted ${cur.n} trading days${cur.n > Math.max(...trips.filter(t => t.done).map(t => t.n)) ? ', the longest yet' : ''}.${cur.open ? ` The strait opened for ${num(cur.open)} ${cur.open === 1 ? 'week' : 'weeks'} in ${months.join(' and ')}${lastAre === 'shut' ? ' and shut again' : ''}.` : ''}`;
+          t5 += ` It is calling war a ${ORD[trips.indexOf(cur)] || 'further'} time now. This one has lasted ${cur.n} trading days${cur.n > Math.max(...trips.filter(t => t.done).map(t => t.n)) ? ', the longest yet' : ''}.${cur.open ? ` The strait opened for ${num(cur.open)} ${cur.open === 1 ? 'week' : 'weeks'} in ${joinList(months)}${lastAre === 'shut' ? ' and shut again' : ''}.` : ''}`;
         }
         p.splice(p.length - 1, 0, t5 + '</p>'); // before the last, so the section still ends on its question
       }
@@ -531,7 +579,7 @@ themeBtn.onclick = () => { const t = rootEl.dataset.theme === 'paper' ? 'ink' : 
   $('#rule-are').textContent = Q.rules.are + ' Ship signals and barrels are different measures. Ship signals fell to a few percent of normal as tankers switched off their transponders. The trackers count barrels by other means and see more. Kpler states the pre-war rate as 17 to 18 million barrels a day depending on what is counted, so a share here is approximate.';
   $('#rule-deaths').textContent = Q.rules.deaths + ' The site\'s map and the moment page use the same file.';
   $('#rule-sources').textContent = `BNO: ${Q.sources.bno}. Ship signals: ${Q.sources.portwatch}. Tracker readings: ${Q.sources.ledger}. Oilflows reads the same figures. Deaths: ${Q.sources.ucdp}. Built ${Q.generated_at_utc.slice(0, 10)} by scripts/build_quadrant.py.`;
-  $('#table').innerHTML = `<tr><th>week of</th><th>BNO</th><th>think</th><th>are</th><th>deaths</th><th>box</th></tr>` + W.map(w => `<tr><td>${esc(fd(w.week))}${w.partial ? ' (so far)' : ''}</td><td>${w.bno != null ? w.bno.toFixed(2) : '–'}</td><td>${THINK[w.think] || '–'}</td><td>${w.strait ? pct(w.strait.share) + (w.strait.source === 'ledger' ? ` · ${w.strait.tracker} ${w.strait.mbd}` : ' · ship signals') + (w.strait_against || []).map(a => ` · disputed: ${a.tracker} ${a.mbd}`).join('') : '–'}</td><td>${w.deaths.state === 'unknown' ? 'not counted' : w.deaths.best.toLocaleString('en-US') + (w.deaths.provisional ? ' (p)' : '')}</td><td>${esc(CELLS[w.cell] || '–')}</td></tr>`).join('');
+  $('#table').innerHTML = `<thead><tr><th>week of</th><th>BNO</th><th>think</th><th>are</th><th>deaths</th><th>box</th></tr></thead><tbody>` + W.map(w => `<tr><td>${esc(fd(w.week))}${w.partial ? ' (so far)' : ''}</td><td>${w.bno != null ? w.bno.toFixed(2) : '–'}</td><td>${THINK[w.think] || '–'}</td><td>${w.strait ? pct(w.strait.share) + (w.strait.source === 'ledger' ? ` · ${w.strait.tracker} ${w.strait.mbd} (${w.strait.basis === 'monthly' ? MON[Number(w.strait.date.slice(5, 7)) - 1] + ' avg' : fd(w.strait.date)})` : ' · ship signals') + (w.strait_against || []).map(a => ` · disputed: ${a.tracker} ${a.mbd} (${fd(a.date)})`).join('') : '–'}</td><td>${w.deaths.state === 'unknown' ? 'not counted' : w.deaths.best.toLocaleString('en-US') + (w.deaths.provisional ? ' (p)' : '')}</td><td>${esc(CELLS[w.cell] || '–')}</td></tr>`).join('') + `</tbody>`;
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d19fe92168a647a587302167966fb3c7"}'></script><!-- End Cloudflare Web Analytics -->

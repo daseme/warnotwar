@@ -14,11 +14,12 @@
     background: #1a1a1a;
   }
   #message {
-    font-size: 12vw;
+    font-size: min(12vw, 18vh);
     color: #fff;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     text-align: center;
+    padding: 0 24px;
     transition: opacity 0.8s ease;
     line-height: 1;
   }
@@ -28,16 +29,22 @@
     text-align: center;
   }
   #info-link a {
+    position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     width: 20px; height: 20px;
-    border: 1px solid rgba(255,255,255,0.4);
+    border: 1px solid rgba(255,255,255,0.5);
     border-radius: 50%;
-    color: rgba(255,255,255,0.5);
+    color: rgba(255,255,255,0.65);
     font-family: monospace;
     font-size: 12px;
     text-decoration: none;
+  }
+  #info-link a::after {
+    content: "";
+    position: absolute;
+    inset: -10px;
   }
   #info-link a:hover {
     color: rgba(255,255,255,0.9);
@@ -63,7 +70,7 @@
   // --------------------------------------------------------------
 
   // Adam, 1 September 2026: "Point size of WAR could increase with every dollar over 55"
-  const BASE_VW = 6, VW_PER_DOLLAR = 1.45, MAX_VW = 32;
+  const BASE_VW = 12, VW_PER_DOLLAR = 1.45, MAX_VW = 32;
   function warSize(price) {
     const vw = Math.min(BASE_VW + (price - HIGH_MIN) * VW_PER_DOLLAR, MAX_VW);
     return `min(${vw.toFixed(2)}vw, 78vh)`;
@@ -71,14 +78,15 @@
 
   // the word on the page and what it should become. A refresh that leaves the
   // word unchanged does not blink, and a fade always lands on the newest state.
-  let shown = null, want = {};
+  let shown = null, want = {}, fadeTimer = null;
   function setMessage(text, color, size) {
     const el = document.getElementById("message");
     want = { text, color, size: size || "" };
     if (text === shown) { el.style.fontSize = want.size; return; }
     shown = text;
+    clearTimeout(fadeTimer);
     el.style.opacity = 0;
-    setTimeout(() => {
+    fadeTimer = setTimeout(() => {
       el.textContent = want.text;
       el.style.fontSize = want.size;
       document.body.style.backgroundColor = want.color;
@@ -103,7 +111,7 @@
   // the last stored daily close from this site's own history, or null
   async function lastClose() {
     try {
-      const hist = await fetch("/history.json").then(r => r.json());
+      const hist = await fetch("/history.json", { cache: "no-cache" }).then(r => r.json());
       const last = hist[hist.length - 1];
       return last && last.p > 0 ? last.p : null;
     } catch (e) { return null; }
