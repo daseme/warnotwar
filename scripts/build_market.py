@@ -294,6 +294,23 @@ def main():
         },
     }
 
+    def same_json(path, payload, ignore=()):
+        try:
+            with open(path, encoding="utf-8") as f:
+                old = json.load(f)
+        except (OSError, json.JSONDecodeError):
+            return False
+        new = json.loads(json.dumps(payload))
+        if isinstance(old, dict) and isinstance(new, dict):
+            for k in ignore:
+                old.pop(k, None)
+                new.pop(k, None)
+        return old == new
+
+    if same_json(OUT_DAILY, rows) and same_json(OUT_META, meta, ("generated_at_utc",)):
+        print("market data unchanged; skipping write")
+        return
+
     with open(OUT_DAILY, "w") as f:
         json.dump(rows, f, separators=(",", ":"))
     with open(OUT_META, "w") as f:

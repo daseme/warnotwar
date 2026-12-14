@@ -53,6 +53,17 @@ def main():
         "weekly": weekly,
         "monthly": monthly,
     }
+    if OUT.exists():
+        try:
+            old = json.loads(OUT.read_text(encoding="utf-8"))
+            new = json.loads(json.dumps(out))
+            old.pop("generated", None)
+            new.pop("generated", None)
+            if old == new:
+                print(f"SPR unchanged (latest {last_d} {last_v} mb); skipping write")
+                return
+        except (OSError, json.JSONDecodeError):
+            pass
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, separators=(",", ":")))
     print(f"wrote {OUT} latest {last_d} {last_v} mb ({len(weekly)} weekly, {len(monthly)} monthly)")

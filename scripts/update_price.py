@@ -26,20 +26,34 @@ if not price:
 # Date the entry by the last trade, in New York time. The scheduled run
 # often fires hours late, past midnight UTC, so the run-time date would
 # label the close with the wrong day (and drop days when two runs collide).
+# Also skip writing today's quote while the NYSE session is still open
+# (before 16:10 NY time), so delayed runs never record an intraday price
+# as the day's close.
 NY = ZoneInfo("America/New_York")
+now_ny = datetime.datetime.now(NY)
 if traded_at:
     day = datetime.datetime.fromtimestamp(traded_at, NY).strftime("%Y-%m-%d")
 else:
-    day = datetime.datetime.now(NY).strftime("%Y-%m-%d")
+    day = now_ny.strftime("%Y-%m-%d")
+
+today_ny = now_ny.strftime("%Y-%m-%d")
+market_closed = now_ny.weekday() >= 5 or now_ny.hour > 16 or (now_ny.hour == 16 and now_ny.minute >= 10)
+if day == today_ny and not market_closed:
+    print(f"Market still open for {day} ({now_ny:%H:%M} NY); skipping intraday quote {price}")
+    sys.exit(0)
 
 history = history_file.load()
 
 last = history[-1]["d"] if history else ""
 if last == day:
+    before = dict(history[-1])
     history[-1]["p"] = round(price, 2)
     if high:
         # keep the highest high seen across runs on the same day
         history[-1]["h"] = round(max(high, history[-1].get("h", 0)), 2)
+    if history[-1] == before:
+        print(f"Unchanged entry: {day} = {history[-1]['p']}")
+        sys.exit(0)
     print(f"Updated entry: {day} = {price}")
 elif day > last:
     entry = {"d": day, "p": round(price, 2)}

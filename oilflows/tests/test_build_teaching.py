@@ -12,7 +12,9 @@ from oilflows.build_teaching import (
     checkpoint_dates,
 )
 
-PUBLISHED = Path(__file__).resolve().parents[1] / "data" / "published"
+_OILFLOWS_PUBLISHED = Path(__file__).resolve().parents[1] / "data" / "published"
+_SITE_DATA = Path(__file__).resolve().parents[2] / "data"
+PUBLISHED = _OILFLOWS_PUBLISHED if (_OILFLOWS_PUBLISHED / "oilflows_daily.json").exists() else _SITE_DATA
 
 
 @pytest.fixture(scope="module")

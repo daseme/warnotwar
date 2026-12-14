@@ -279,7 +279,21 @@ def main():
             "iran": "The discount is the price of Iranian Light against ICE Brent quoted by traders for that month; the fill is the export volume against the pre-war 1.7 million barrels a day. October has a volume statement and no price, because no cargo was being sold.",
         },
     }
-    with open(os.path.join(DATA, "barrel.json"), "w", encoding="utf-8") as f:
+    out_path = os.path.join(DATA, "barrel.json")
+    unchanged = False
+    try:
+        with open(out_path, encoding="utf-8") as f:
+            old = json.load(f)
+        new = json.loads(json.dumps(out))
+        old.pop("generated_at_utc", None)
+        new.pop("generated_at_utc", None)
+        unchanged = (old == new)
+    except (OSError, json.JSONDecodeError):
+        unchanged = False
+    if unchanged:
+        print("barrel unchanged; skipping write")
+        return 0
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
         f.write("\n")
     print(f"components to {latest_c}; weekly to {gas_w[-1]['date']}; spot to {months_2026[-1]}; exports to {max(exports)}")

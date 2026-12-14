@@ -34,7 +34,19 @@ def main():
     }
     for k, sid in SERIES.items():
         out[k] = pull(sid)
-    json.dump(out, open(os.path.join(ROOT, 'data', 'oil_monthly.json'), 'w'), separators=(',', ':'))
+    out_path = os.path.join(ROOT, 'data', 'oil_monthly.json')
+    try:
+        old = json.load(open(out_path, encoding='utf-8'))
+        new = json.loads(json.dumps(out))
+        old.pop('pulled', None)
+        new.pop('pulled', None)
+        if old == new:
+            print('oil_monthly unchanged; skipping write')
+            return
+    except (OSError, json.JSONDecodeError):
+        pass
+    with open(out_path, 'w', encoding='utf-8') as f:
+        json.dump(out, f, separators=(',', ':'))
     print('wrote data/oil_monthly.json:', {k: (v[0][0], v[-1][0], len(v)) for k, v in out.items() if isinstance(v, list)})
 
 

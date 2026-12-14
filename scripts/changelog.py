@@ -96,7 +96,19 @@ def main():
         prev = d
     first = versions[0][1] if versions else None
     out = {'rule': 'Computed from every saved version of the data file, one line per change a reader would care about, dated by the save. Hand-written reasons are in the corrections log; this list has none.', 'first': first, 'built': date.today().isoformat(), 'changes': changes}
-    json.dump(out, open(os.path.join(ROOT, 'data', 'changes.json'), 'w'), indent=1, ensure_ascii=False)
+    out_path = os.path.join(ROOT, 'data', 'changes.json')
+    try:
+        old = json.load(open(out_path, encoding='utf-8'))
+        new = json.loads(json.dumps(out))
+        old.pop('built', None)
+        new.pop('built', None)
+        if old == new:
+            print('changes.json unchanged; skipping write')
+            return
+    except (OSError, json.JSONDecodeError):
+        pass
+    with open(out_path, 'w', encoding='utf-8') as f:
+        json.dump(out, f, indent=1, ensure_ascii=False)
     print('wrote data/changes.json:', len(changes), 'changes over', len(versions), 'versions')
 
 

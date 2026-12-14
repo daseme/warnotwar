@@ -24,11 +24,11 @@ jobs:
         run: |
           git config user.name "oilflows-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ oilflows/data/published/
+          git add data/
           if git diff --cached --quiet; then
             echo "no data changes"
           else
-            git commit -m "weekly oilflows refresh: PortWatch, JODI, EIA, market, quadrant"
+            git commit -m "weekly oilflows refresh: PortWatch, JODI, EIA, market, quadrant, oil_monthly, barrel"
             # another bot may have pushed while this ran: replay on top and try again
             for attempt in 1 2 3; do
               if git pull --rebase && git push; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi

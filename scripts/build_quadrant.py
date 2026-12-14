@@ -301,9 +301,24 @@ def main():
         "current": current,
         "weeks": weeks,
     }
-    with open(os.path.join(DATA, "quadrant.json"), "w", encoding="utf-8") as f:
-        json.dump(out, f, indent=1, ensure_ascii=False)
-        f.write("\n")
+    qpath = os.path.join(DATA, "quadrant.json")
+    unchanged = False
+    try:
+        with open(qpath, encoding="utf-8") as f:
+            old = json.load(f)
+        new = json.loads(json.dumps(out))
+        old.pop("generated_at_utc", None)
+        new.pop("generated_at_utc", None)
+        unchanged = (old == new)
+    except (OSError, json.JSONDecodeError):
+        unchanged = False
+
+    if unchanged:
+        print("quadrant unchanged; skipping write")
+    else:
+        with open(qpath, "w", encoding="utf-8") as f:
+            json.dump(out, f, indent=1, ensure_ascii=False)
+            f.write("\n")
 
     print(f"{len(weeks)} weeks from {weeks[0]['week']}; {len(full)} full weeks placed")
     for k, v in sorted(counts.items(), key=lambda kv: -kv[1]):

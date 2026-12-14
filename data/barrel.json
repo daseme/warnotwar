@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-11-09T22:12:45Z",
+ "generated_at_utc": "2026-12-14T21:40:15Z",
  "war_start": "2026-02-28",
  "prewar_month": "2026-02",
  "driver": {
@@ -326,10 +326,26 @@
       "distribution": 0.507,
       "taxes": 0.523
      }
+    },
+    {
+     "month": "2026-09",
+     "price": 4.355,
+     "share": {
+      "crude": 52.0,
+      "refining": 24.7,
+      "distribution": 11.3,
+      "taxes": 12.0
+     },
+     "usd": {
+      "crude": 2.265,
+      "refining": 1.076,
+      "distribution": 0.492,
+      "taxes": 0.523
+     }
     }
    ],
    "facts": {
-    "latest_month": "2026-08",
+    "latest_month": "2026-09",
     "prewar": {
      "month": "2026-02",
      "price": 2.908,
@@ -347,64 +363,64 @@
      }
     },
     "latest": {
-     "month": "2026-08",
-     "price": 4.058,
+     "month": "2026-09",
+     "price": 4.355,
      "share": {
-      "crude": 50.3,
-      "refining": 24.4,
-      "distribution": 12.5,
-      "taxes": 12.9
+      "crude": 52.0,
+      "refining": 24.7,
+      "distribution": 11.3,
+      "taxes": 12.0
      },
      "usd": {
-      "crude": 2.041,
-      "refining": 0.99,
-      "distribution": 0.507,
+      "crude": 2.265,
+      "refining": 1.076,
+      "distribution": 0.492,
       "taxes": 0.523
      }
     },
     "change_usd": {
-     "crude": 0.529,
-     "refining": 0.496,
-     "distribution": 0.12,
+     "crude": 0.753,
+     "refining": 0.582,
+     "distribution": 0.105,
      "taxes": 0.005
     },
-    "price_change": 1.15,
+    "price_change": 1.447,
     "refining_share": {
-     "value": 24.4,
-     "rank_from_top": 16,
-     "of": 320,
+     "value": 24.7,
+     "rank_from_top": 15,
+     "of": 321,
      "previous_higher_month": "2026-07"
     },
     "crude_share": {
-     "value": 50.3,
-     "rank_from_top": 211,
-     "of": 320,
+     "value": 52.0,
+     "rank_from_top": 186,
+     "of": 321,
      "previous_higher_month": "2026-06"
     },
     "distribution_share": {
-     "value": 12.5,
-     "rank_from_top": 151,
-     "of": 320,
-     "previous_higher_month": "2026-06"
+     "value": 11.3,
+     "rank_from_top": 183,
+     "of": 321,
+     "previous_higher_month": "2026-08"
     },
     "price_month": {
-     "value": 4.058,
-     "rank_from_top": 9,
-     "of": 320,
+     "value": 4.355,
+     "rank_from_top": 5,
+     "of": 321,
      "previous_higher_month": "2026-05"
     },
     "weekly": {
      "latest": {
-      "date": "2026-11-02",
-      "v": 3.996
+      "date": "2026-12-07",
+      "v": 3.295
      },
      "max": {
       "date": "2022-06-13",
       "v": 4.844
      },
      "first": "1990-08-20",
-     "latest_rank_from_top": 37,
-     "weeks": 1884,
+     "latest_rank_from_top": 329,
+     "weeks": 1889,
      "war_max": {
       "date": "2026-05-11",
       "v": 4.353
@@ -795,6 +811,26 @@
     {
      "date": "2026-11-02",
      "v": 3.996
+    },
+    {
+     "date": "2026-11-09",
+     "v": 3.836
+    },
+    {
+     "date": "2026-11-16",
+     "v": 3.633
+    },
+    {
+     "date": "2026-11-23",
+     "v": 3.461
+    },
+    {
+     "date": "2026-11-30",
+     "v": 3.315
+    },
+    {
+     "date": "2026-12-07",
+     "v": 3.295
     }
    ]
   },
@@ -1120,10 +1156,26 @@
       "distribution": 0.623,
       "taxes": 0.601
      }
+    },
+    {
+     "month": "2026-09",
+     "price": 6.291,
+     "share": {
+      "crude": 36.0,
+      "refining": 44.0,
+      "distribution": 10.4,
+      "taxes": 9.6
+     },
+     "usd": {
+      "crude": 2.265,
+      "refining": 2.768,
+      "distribution": 0.654,
+      "taxes": 0.604
+     }
     }
    ],
    "facts": {
-    "latest_month": "2026-08",
+    "latest_month": "2026-09",
     "prewar": {
      "month": "2026-02",
      "price": 3.722,
@@ -1141,64 +1193,64 @@
      }
     },
     "latest": {
-     "month": "2026-08",
-     "price": 5.462,
+     "month": "2026-09",
+     "price": 6.291,
      "share": {
-      "crude": 37.3,
-      "refining": 40.3,
-      "distribution": 11.4,
-      "taxes": 11.0
+      "crude": 36.0,
+      "refining": 44.0,
+      "distribution": 10.4,
+      "taxes": 9.6
      },
      "usd": {
-      "crude": 2.037,
-      "refining": 2.201,
-      "distribution": 0.623,
-      "taxes": 0.601
+      "crude": 2.265,
+      "refining": 2.768,
+      "distribution": 0.654,
+      "taxes": 0.604
      }
     },
     "change_usd": {
-     "crude": 0.526,
-     "refining": 1.36,
-     "distribution": -0.144,
-     "taxes": 0.002
+     "crude": 0.754,
+     "refining": 1.927,
+     "distribution": -0.113,
+     "taxes": 0.005
     },
-    "price_change": 1.74,
+    "price_change": 2.569,
     "refining_share": {
-     "value": 40.3,
+     "value": 44.0,
      "rank_from_top": 1,
-     "of": 292,
+     "of": 293,
      "previous_higher_month": null
     },
     "crude_share": {
-     "value": 37.3,
-     "rank_from_top": 285,
-     "of": 292,
-     "previous_higher_month": "2026-07"
+     "value": 36.0,
+     "rank_from_top": 287,
+     "of": 293,
+     "previous_higher_month": "2026-08"
     },
     "distribution_share": {
-     "value": 11.4,
-     "rank_from_top": 208,
-     "of": 292,
-     "previous_higher_month": "2026-06"
+     "value": 10.4,
+     "rank_from_top": 226,
+     "of": 293,
+     "previous_higher_month": "2026-08"
     },
     "price_month": {
-     "value": 5.462,
-     "rank_from_top": 6,
-     "of": 292,
-     "previous_higher_month": "2026-05"
+     "value": 6.291,
+     "rank_from_top": 1,
+     "of": 293,
+     "previous_higher_month": null
     },
     "weekly": {
      "latest": {
-      "date": "2026-11-02",
-      "v": 6.292
+      "date": "2026-12-07",
+      "v": 5.286
      },
      "max": {
       "date": "2026-09-21",
       "v": 6.529
      },
      "first": "1994-03-21",
-     "latest_rank_from_top": 4,
-     "weeks": 1703,
+     "latest_rank_from_top": 47,
+     "weeks": 1708,
      "war_max": {
       "date": "2026-09-21",
       "v": 6.529
@@ -1589,6 +1641,26 @@
     {
      "date": "2026-11-02",
      "v": 6.292
+    },
+    {
+     "date": "2026-11-09",
+     "v": 6.127
+    },
+    {
+     "date": "2026-11-16",
+     "v": 5.937
+    },
+    {
+     "date": "2026-11-23",
+     "v": 5.695
+    },
+    {
+     "date": "2026-11-30",
+     "v": 5.474
+    },
+    {
+     "date": "2026-12-07",
+     "v": 5.286
     }
    ]
   }
@@ -1916,6 +1988,10 @@
    {
     "month": "2026-10",
     "usd": 102.07
+   },
+   {
+    "month": "2026-11",
+    "usd": 89.38
    }
   ],
   "brent": [
@@ -2031,8 +2107,13 @@
    },
    {
     "month": "2026-11",
-    "usd": 107.21,
-    "source": "average of FRED daily Brent spot, 2 days to 2026-11-03"
+    "usd": 95.66,
+    "source": "EIA"
+   },
+   {
+    "month": "2026-12",
+    "usd": 98.84,
+    "source": "average of FRED daily Brent spot, 6 days to 2026-12-08"
    }
   ],
   "exports_kbd": [
@@ -2115,12 +2196,16 @@
    {
     "month": "2026-08",
     "kbd": 3992.0
+   },
+   {
+    "month": "2026-09",
+    "kbd": 4098.0
    }
   ],
   "prewar_wti": 64.51,
   "latest_wti": {
-   "month": "2026-10",
-   "usd": 102.07
+   "month": "2026-11",
+   "usd": 89.38
   },
   "exports_prewar": 4345.0,
   "exports_peak": [
@@ -2727,10 +2812,10 @@
   }
  },
  "sources": {
-  "components": "EIA Gasoline and Diesel Fuel Update, pump components history (gaspump_hist.php, dieselpump_hist.php), latest month 2026-08",
-  "weekly": "EIA weekly retail prices, pswrgvwall.xls and psw18vwall.xls, latest week 2026-11-02",
-  "spot": "EIA spot prices, RWTC and RBRTE monthly, latest 2026-10",
-  "exports": "EIA U.S. exports of crude oil, MCREXUS2 monthly, latest 2026-08",
+  "components": "EIA Gasoline and Diesel Fuel Update, pump components history (gaspump_hist.php, dieselpump_hist.php), latest month 2026-09",
+  "weekly": "EIA weekly retail prices, pswrgvwall.xls and psw18vwall.xls, latest week 2026-12-07",
+  "spot": "EIA spot prices, RWTC and RBRTE monthly, latest 2026-11",
+  "exports": "EIA U.S. exports of crude oil, MCREXUS2 monthly, latest 2026-09",
   "quotes": "data/barrel_quotes.csv, 37 dated quotes"
  },
  "method": {

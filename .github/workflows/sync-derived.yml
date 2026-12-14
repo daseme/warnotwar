@@ -1,0 +1,59 @@
+name: Sync derived data files
+
+# Rebuilds data/quadrant.json and data/changes.json whenever upstream curated
+# files land on main (for example after merging a weekly news/map PR).
+# Runs with fetch-depth: 0 so scripts/changelog.py sees the full git history.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/hormuz_verification.json'
+      - 'data/conflicts.json'
+      - 'data/ucdp.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: python3 scripts/build_quadrant.py
+      - run: python3 scripts/check_quadrant.py
+      - run: python3 scripts/changelog.py
+      - name: commit if changed
+        id: commit
+        run: |
+          git config user.name "sync-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/quadrant.json data/changes.json
+          if git diff --cached --quiet; then
+            echo "no derived changes"
+          else
+            git commit -m "sync derived data: quadrant and map changelog"
+            for attempt in 1 2 3; do
+              if git pull --rebase && git push; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 10))
+            done
+            echo "could not push after three tries"; exit 1
+          fi
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.pushed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit
+    concurrency:
+      group: deploy
+      cancel-in-progress: false

@@ -10,7 +10,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT/oilflows"
 
-PY="${PYTHON:-.venv/bin/python}"
+PY="${PYTHON:-$ROOT/oilflows/.venv/bin/python}"
 if [ ! -x "$PY" ] && ! command -v "$PY" >/dev/null 2>&1; then
   PY="python3"
 fi
@@ -26,8 +26,10 @@ done
 # teaching checkpoints, then the copy into data/
 PYTHON="$PY" bash "$ROOT/scripts/publish_oilflows.sh"
 
-# the quadrant reads the files just published
+# the quadrant reads the files just published; monthly Brent/WTI and barrel refresh weekly too
 cd "$ROOT"
 python3 scripts/build_quadrant.py >/dev/null
 python3 scripts/check_quadrant.py --quiet
+python3 scripts/build_oil_monthly.py
+"$PY" scripts/build_barrel.py >/dev/null
 echo "weekly refresh complete"
