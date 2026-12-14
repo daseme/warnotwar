@@ -204,10 +204,14 @@ def test_publish_payload_is_strict_json():
     text = json.dumps(payload, allow_nan=False)
 
     round_trip = json.loads(text)
-    # ledger as of 2026-11-29: Rubio 13-14 mb/d (c13) and Wright's 14 of
-    # 12 Oct (c11) are the only claims left in the window, so 14 tops it
-    assert round_trip["current_episode"]["claim_high_mbd"] == 14.0
-    assert round_trip["current_episode"]["independent_consensus_mbd"] == 9.25  # Kpler, 7-day average to 24 Nov 2026 (e66)
+    # ledger as of 2026-12-12: the newest reading in the crude-family
+    # Hormuz window is Kpler's 8.96 for the seven days to 9 Dec (e72),
+    # which puts the 45-day window's start at 25 Oct. The last comparable
+    # U.S. Hormuz-only rate claim is Rubio's 13-14 of 15 Oct (c13), so no
+    # claim is left in the window and the episode lapses. A null episode
+    # is the rule working, not a missing value: the panel goes quiet
+    # rather than comparing a stale claim with a current estimate.
+    assert round_trip["current_episode"] is None
     assert len(round_trip["claims"]) == len(claims)
     # unverified, never adjudicated language
     assert "unverified" in round_trip["method"]["gap"]
@@ -300,14 +304,19 @@ def test_episode_reflects_wright_revision():
     estimates = load_estimates(CURATED / "hormuz_flow_estimates.csv")
 
     ep = build_current_episode(claims, estimates)
-    # ledger as of 2026-11-29: the anchor moved to Kpler's 24 Nov reading
-    # (e66), so the 45-day window now starts after Bessent's 15-22 of
-    # 27 Sep (c10) and holds only Wright's 14 of 12 Oct (c11) and Rubio's
-    # 13-14 of 15 Oct (c13); Rubio's 13 is the floor
-    assert ep["claim_low_mbd"] == 13.0
-    assert ep["claim_high_mbd"] == 14.0
-    # the newest reading is Kpler's 9.25 for the seven days to 24 Nov
-    # (e66), below the 10.0 of the week to 10 Nov (e62) and below both
-    # claims in the window, so the whole gap stays positive
-    assert round(ep["gap_low_mbd"], 2) == 3.75
-    assert round(ep["gap_high_mbd"], 2) == 4.75
+    # ledger as of 2026-12-12: the anchor moved to Kpler's reading for the
+    # seven days to 9 Dec (e72, 8.96), so the 45-day window now starts at
+    # 25 Oct, after Wright's 14 of 12 Oct (c11) and Rubio's 13-14 of
+    # 15 Oct (c13). No comparable U.S. Hormuz-only outbound rate claim in
+    # million barrels a day has been made since, so both sides of the
+    # comparison are no longer in the same window and the episode lapses.
+    assert ep is None
+    # the claim side is what ran out, not the estimate side: the window
+    # still holds tracker readings, and 8.96 is the newest of them
+    in_window = estimates.loc[
+        (estimates["scope"] == "hormuz_outbound")
+        & (estimates["unit"] == "mbd")
+        & (estimates["estimate_date"] >= "2026-10-25")
+    ]
+    assert not in_window.empty
+    assert claims["claim_date"].max() < pd.Timestamp("2026-10-25")
