@@ -2,25 +2,25 @@
   "schema_version": 1,
   "frequency": "weekly",
   "source": "U.S. Energy Information Administration",
-  "generated_at_utc": "2026-12-11T09:23:42Z",
+  "generated_at_utc": "2026-12-17T22:24:27Z",
   "first_week": "1991-02-08",
-  "last_week": "2026-12-04",
+  "last_week": "2026-12-11",
   "latest": {
-    "gasoline_stocks_mbbl": 223.2,
-    "distillate_stocks_mbbl": 112.7,
-    "products_supplied_mbd": 19.85,
-    "gasoline_supplied_mbd": 8.56,
-    "distillate_supplied_mbd": 3.15
+    "gasoline_stocks_mbbl": 226.3,
+    "distillate_stocks_mbbl": 113.3,
+    "products_supplied_mbd": 19.91,
+    "gasoline_supplied_mbd": 8.46,
+    "distillate_supplied_mbd": 3.81
   },
   "gasoline_days_cover": {
-    "latest": 26.1,
-    "rank_from_low": 1293,
-    "weeks_observed": 1869
+    "latest": 26.8,
+    "rank_from_low": 1401,
+    "weeks_observed": 1870
   },
   "distillate_days_cover": {
-    "latest": 35.8,
-    "rank_from_low": 1181,
-    "weeks_observed": 1869
+    "latest": 29.8,
+    "rank_from_low": 436,
+    "weeks_observed": 1870
   },
   "definitions": {
     "days_cover": "Product stocks divided by that week's product supplied (EIA's consumption proxy). A cushion ratio, not a countdown — refineries keep producing.",

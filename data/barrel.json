@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-14T21:40:15Z",
+ "generated_at_utc": "2026-12-17T22:24:49Z",
  "war_start": "2026-02-28",
  "prewar_month": "2026-02",
  "driver": {
@@ -411,16 +411,16 @@
     },
     "weekly": {
      "latest": {
-      "date": "2026-12-07",
-      "v": 3.295
+      "date": "2026-12-14",
+      "v": 3.225
      },
      "max": {
       "date": "2022-06-13",
       "v": 4.844
      },
      "first": "1990-08-20",
-     "latest_rank_from_top": 329,
-     "weeks": 1889,
+     "latest_rank_from_top": 366,
+     "weeks": 1890,
      "war_max": {
       "date": "2026-05-11",
       "v": 4.353
@@ -831,6 +831,10 @@
     {
      "date": "2026-12-07",
      "v": 3.295
+    },
+    {
+     "date": "2026-12-14",
+     "v": 3.225
     }
    ]
   },
@@ -1241,16 +1245,16 @@
     },
     "weekly": {
      "latest": {
-      "date": "2026-12-07",
-      "v": 5.286
+      "date": "2026-12-14",
+      "v": 5.015
      },
      "max": {
       "date": "2026-09-21",
       "v": 6.529
      },
      "first": "1994-03-21",
-     "latest_rank_from_top": 47,
-     "weeks": 1708,
+     "latest_rank_from_top": 68,
+     "weeks": 1709,
      "war_max": {
       "date": "2026-09-21",
       "v": 6.529
@@ -1661,6 +1665,10 @@
     {
      "date": "2026-12-07",
      "v": 5.286
+    },
+    {
+     "date": "2026-12-14",
+     "v": 5.015
     }
    ]
   }
@@ -2112,8 +2120,8 @@
    },
    {
     "month": "2026-12",
-    "usd": 98.84,
-    "source": "average of FRED daily Brent spot, 6 days to 2026-12-08"
+    "usd": 93.78,
+    "source": "average of FRED daily Brent spot, 11 days to 2026-12-15"
    }
   ],
   "exports_kbd": [
@@ -2813,7 +2821,7 @@
  },
  "sources": {
   "components": "EIA Gasoline and Diesel Fuel Update, pump components history (gaspump_hist.php, dieselpump_hist.php), latest month 2026-09",
-  "weekly": "EIA weekly retail prices, pswrgvwall.xls and psw18vwall.xls, latest week 2026-12-07",
+  "weekly": "EIA weekly retail prices, pswrgvwall.xls and psw18vwall.xls, latest week 2026-12-14",
   "spot": "EIA spot prices, RWTC and RBRTE monthly, latest 2026-11",
   "exports": "EIA U.S. exports of crude oil, MCREXUS2 monthly, latest 2026-09",
   "quotes": "data/barrel_quotes.csv, 37 dated quotes"

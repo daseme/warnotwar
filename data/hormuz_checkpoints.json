@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-11T09:23:43Z",
+  "generated_at_utc": "2026-12-17T22:24:27Z",
   "note": "Real dated checkpoints from the record, for the teaching module's real-tape mode. Selection is rule-derived from events statable without knowing the future: pre-shock anchor, first and last Hormuz threshold crossings, month-firsts snapped to observed market days, latest observation. Every value is the latest figure PUBLISHED by the checkpoint date, per field, with its own as-of date. Peak markers are hindsight and ship as reveal-time annotations only.",
   "revision_note": "Archive values: activity indices are revised after first publication, so the reading a checkpoint shows is today's archive of that date, not a screenshot of what a reader saw then.",
   "sources": {
@@ -200,7 +200,7 @@
       "hormuz_asof": "2026-07-31",
       "yanbu": 46.8,
       "yanbu_asof": "2026-07-28",
-      "fujairah": 62.1,
+      "fujairah": 62.0,
       "fujairah_asof": "2026-07-31",
       "buffer": 41.1,
       "buffer_week_end": "2026-07-24"
@@ -263,7 +263,7 @@
       "id": "2026-12-01",
       "date": "2026-12-01",
       "why": "first market day of December",
-      "days_to_next": 7,
+      "days_to_next": 14,
       "brent": 98.28,
       "brent_asof": "2026-12-01",
       "bno": 61.96,
@@ -278,22 +278,22 @@
       "buffer_week_end": "2026-11-20"
     },
     {
-      "id": "2026-12-08",
-      "date": "2026-12-08",
+      "id": "2026-12-15",
+      "date": "2026-12-15",
       "why": "latest observation",
       "days_to_next": null,
-      "brent": 101.36,
-      "brent_asof": "2026-12-08",
-      "bno": 59.42,
-      "bno_asof": "2026-12-08",
-      "hormuz": 0.6,
-      "hormuz_asof": "2026-12-05",
+      "brent": 83.33,
+      "brent_asof": "2026-12-15",
+      "bno": 54.41,
+      "bno_asof": "2026-12-15",
+      "hormuz": 4.0,
+      "hormuz_asof": "2026-12-12",
       "yanbu": 8.3,
       "yanbu_asof": "2026-11-24",
-      "fujairah": 100.3,
-      "fujairah_asof": "2026-12-04",
-      "buffer": 39.8,
-      "buffer_week_end": "2026-11-27"
+      "fujairah": 42.6,
+      "fujairah_asof": "2026-12-11",
+      "buffer": 39.6,
+      "buffer_week_end": "2026-12-04"
     }
   ]
 }
