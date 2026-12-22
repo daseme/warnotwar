@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at_utc": "2026-12-19T00:54:01Z",
+ "generated_at_utc": "2026-12-22T02:52:22Z",
  "war_start": "2026-02-28",
  "rules": {
   "think": "BNO's last close of the week, read the way the front page reads it. Under $49 it says peace. Over $55 it says war. Between them is the perpetual war sweet spot.",
@@ -27,7 +27,7 @@
   "deaths_conflict_month": 25
  },
  "sources": {
-  "bno": "daily closes from Yahoo Finance, last 2026-12-18",
+  "bno": "daily closes from Yahoo Finance, last 2026-12-21",
   "portwatch": "IMF PortWatch, seven-day tanker count at the strait, last 2026-12-13",
   "ledger": "the tracker figures we keep beside the U.S. statements, newest 2026-12-09",
   "ucdp": "Uppsala, GED 26.1, Candidate 26.01 to 26.09, Candidate 26.0.10, reaching 2026-10, pulled 2026-12-10"
@@ -91,12 +91,12 @@
  "counts": {
   "are-not-think": 10,
   "are-sweet": 14,
-  "are-think": 11,
+  "are-think": 12,
   "think-not-are": 4,
   "disputed": 2
  },
  "counts_sweet_as_think": {
-  "are-think": 25,
+  "are-think": 26,
   "are-not-think": 10,
   "think-not-are": 4,
   "neither": 0
@@ -109,7 +109,7 @@
    "2026-10"
   ]
  },
- "weeks_full": 41,
+ "weeks_full": 42,
  "weeks_unplaced": [],
  "lags": [
   {
@@ -138,16 +138,16 @@
   }
  ],
  "current": {
-  "week": "2026-12-14",
-  "to": "2026-12-20",
+  "week": "2026-12-21",
+  "to": "2026-12-27",
   "partial": true,
-  "bno": 59.1,
-  "bno_date": "2026-12-18",
+  "bno": 59.38,
+  "bno_date": "2026-12-21",
   "think": "war",
   "days": {
    "peace": 0,
-   "sweet": 1,
-   "war": 4
+   "sweet": 0,
+   "war": 1
   },
   "signals": {
    "index": 3.7,
@@ -1633,7 +1633,7 @@
   {
    "week": "2026-12-14",
    "to": "2026-12-20",
-   "partial": true,
+   "partial": false,
    "bno": 59.1,
    "bno_date": "2026-12-18",
    "think": "war",
@@ -1641,6 +1641,41 @@
     "peace": 0,
     "sweet": 1,
     "war": 4
+   },
+   "signals": {
+    "index": 3.7,
+    "date": "2026-12-13",
+    "share": 0.037
+   },
+   "strait": {
+    "source": "ledger",
+    "basis": "weekly",
+    "tracker": "Kpler",
+    "mbd": 8.96,
+    "date": "2026-12-09",
+    "share": 0.527,
+    "estimate_id": "e72"
+   },
+   "are": "shut",
+   "deaths": {
+    "month": "2026-12",
+    "best": null,
+    "state": "unknown",
+    "provisional": true
+   },
+   "cell": "are-think"
+  },
+  {
+   "week": "2026-12-21",
+   "to": "2026-12-27",
+   "partial": true,
+   "bno": 59.38,
+   "bno_date": "2026-12-21",
+   "think": "war",
+   "days": {
+    "peace": 0,
+    "sweet": 0,
+    "war": 1
    },
    "signals": {
     "index": 3.7,
