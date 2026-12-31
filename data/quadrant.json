@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at_utc": "2026-12-30T09:52:10Z",
+ "generated_at_utc": "2026-12-31T01:58:25Z",
  "war_start": "2026-02-28",
  "rules": {
   "think": "BNO's last close of the week, read the way the front page reads it. Under $49 it says peace. Over $55 it says war. Between them is the perpetual war sweet spot.",
@@ -154,7 +154,7 @@
    "date": "2026-12-13",
    "share": 0.037
   },
-  "strait": {
+  "strait_last": {
    "source": "ledger",
    "basis": "weekly",
    "tracker": "Kpler",
@@ -163,14 +163,14 @@
    "share": 0.527,
    "estimate_id": "e72"
   },
-  "are": "shut",
+  "are": null,
   "deaths": {
    "month": "2026-12",
    "best": null,
    "state": "unknown",
    "provisional": true
   },
-  "cell": "are-think"
+  "cell": null
  },
  "weeks": [
   {
@@ -1717,7 +1717,7 @@
     "date": "2026-12-13",
     "share": 0.037
    },
-   "strait": {
+   "strait_last": {
     "source": "ledger",
     "basis": "weekly",
     "tracker": "Kpler",
@@ -1726,14 +1726,14 @@
     "share": 0.527,
     "estimate_id": "e72"
    },
-   "are": "shut",
+   "are": null,
    "deaths": {
     "month": "2026-12",
     "best": null,
     "state": "unknown",
     "provisional": true
    },
-   "cell": "are-think"
+   "cell": null
   }
  ]
 }
