@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-31T09:50:38Z",
+ "generated_at_utc": "2027-01-01T02:10:34Z",
  "schema_version": 1,
  "window_start": "2025-06-23",
  "war_start": "2026-02-28",
@@ -27,16 +27,16 @@
    "value": 57.07
   },
   "ovx": {
-   "date": "2026-12-29",
-   "value": 38.48
+   "date": "2026-12-30",
+   "value": 39.85
   },
   "vix": {
-   "date": "2026-12-29",
-   "value": 15.55
+   "date": "2026-12-30",
+   "value": 16.82
   },
   "ovx_vix": {
-   "date": "2026-12-29",
-   "value": 2.47
+   "date": "2026-12-30",
+   "value": 2.37
   },
   "corr20": {
    "date": "2026-12-30",
@@ -47,8 +47,8 @@
    "value": -6.35
   },
   "us10y": {
-   "date": "2026-12-29",
-   "value": 5.07
+   "date": "2026-12-30",
+   "value": 5.06
   }
  },
  "bno_brent_ratio_60obs_median": 0.6179,
