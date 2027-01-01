@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01T02:10:34Z",
+ "generated_at_utc": "2027-01-01T10:11:51Z",
  "schema_version": 1,
  "window_start": "2025-06-23",
  "war_start": "2026-02-28",
@@ -23,8 +23,8 @@
    "value": 39.6
   },
   "bno": {
-   "date": "2026-12-30",
-   "value": 57.07
+   "date": "2026-12-31",
+   "value": 60.59
   },
   "ovx": {
    "date": "2026-12-30",
@@ -39,12 +39,12 @@
    "value": 2.37
   },
   "corr20": {
-   "date": "2026-12-30",
-   "value": 0.339
+   "date": "2026-12-31",
+   "value": 0.214
   },
   "spy_drawdown_pct": {
-   "date": "2026-12-30",
-   "value": -6.35
+   "date": "2026-12-31",
+   "value": -7.15
   },
   "us10y": {
    "date": "2026-12-30",
@@ -79,7 +79,8 @@
   "2026-09-23",
   "2026-10-01",
   "2026-12-01",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-31"
  ],
  "sources": {
   "brent_spot": "FRED DCOILBRENTEU (EIA Europe Brent Spot FOB, daily, published weekly)",
